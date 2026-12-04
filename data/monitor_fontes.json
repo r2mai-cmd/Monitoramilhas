@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-03T08:07:09-03:00",
+  "atualizado_em": "2026-12-04T05:43:07-03:00",
   "fuso_horario": "America/Sao_Paulo",
   "criterios_triagem": {
     "idade_maxima_dias": 14,
@@ -19,15 +19,15 @@
   "paginas_oficiais_ok": 2,
   "total_buscas_publicas": 16,
   "buscas_publicas_ok": 15,
-  "total_pistas_brutas": 99,
+  "total_pistas_brutas": 92,
   "total_candidatos_triados": 0,
   "total_candidatos_para_validacao": 0,
   "total_campanhas_provavelmente_encerradas": 0,
   "total_campanhas_aguardando_validacao": 0,
   "motivos_exclusao": {
-    "antigos": 77,
+    "antigos": 69,
     "data_ausente_ou_invalida": 19,
-    "sem_sinal_de_transferencia_bonificada": 2,
+    "sem_sinal_de_transferencia_bonificada": 3,
     "provavelmente_encerrados": 1,
     "duplicados": 0
   },
@@ -37,7 +37,7 @@
       "programa": "Azul Fidelidade",
       "parceiro": "Banco BV",
       "url": "https://www.voeazul.com.br/br/pt/ofertas/bv",
-      "consultado_em": "2026-12-03T08:07:09-03:00",
+      "consultado_em": "2026-12-04T05:43:07-03:00",
       "tipo": "pagina_oficial",
       "resultado": "erro_http",
       "http_status": 403,
@@ -47,7 +47,7 @@
       "programa": "Azul Fidelidade",
       "parceiro": "Ofertas Azul",
       "url": "https://www.voeazul.com.br/br/pt/ofertas",
-      "consultado_em": "2026-12-03T08:07:09-03:00",
+      "consultado_em": "2026-12-04T05:43:07-03:00",
       "tipo": "pagina_oficial",
       "resultado": "erro_http",
       "http_status": 403,
@@ -57,7 +57,7 @@
       "programa": "LATAM Pass",
       "parceiro": "Promoções LATAM Pass",
       "url": "https://latampass.latam.com/pt_br/promocoes",
-      "consultado_em": "2026-12-03T08:07:09-03:00",
+      "consultado_em": "2026-12-04T05:43:07-03:00",
       "tipo": "pagina_oficial",
       "resultado": "erro_http",
       "http_status": 403,
@@ -67,7 +67,7 @@
       "programa": "LATAM Pass",
       "parceiro": "Promoções de bancos LATAM Pass",
       "url": "https://web.latampass.latam.com/pt_br/promocao/bancos-milhas-extras",
-      "consultado_em": "2026-12-03T08:07:09-03:00",
+      "consultado_em": "2026-12-04T05:43:07-03:00",
       "tipo": "pagina_oficial",
       "resultado": "erro_http",
       "http_status": 403,
@@ -77,7 +77,7 @@
       "programa": "Smiles",
       "parceiro": "Campanhas Smiles",
       "url": "https://www.smiles.com.br/portal/campanhas",
-      "consultado_em": "2026-12-03T08:07:09-03:00",
+      "consultado_em": "2026-12-04T05:43:07-03:00",
       "tipo": "pagina_oficial",
       "resultado": "erro_http",
       "http_status": 404,
@@ -87,7 +87,7 @@
       "programa": "Livelo",
       "parceiro": "Livelo",
       "url": "https://www.livelo.com.br/",
-      "consultado_em": "2026-12-03T08:07:09-03:00",
+      "consultado_em": "2026-12-04T05:43:07-03:00",
       "tipo": "pagina_oficial",
       "resultado": "consultado",
       "http_status": 200,
@@ -101,10 +101,10 @@
         "promoção"
       ],
       "trechos_para_revisao": [
-        "cado Livre e ganhe pontos Livelo. Compre e Pontue Compre e Pontue Criar Conta Fazer login Ofertas Trocar pontos Juntar pontos Shopping Livelo Viagens Clube Livelo Compra e Turbo Central de ajuda Para empresas Encontre as melhores oportunidades de viagem com a Livelo! Destaques da Semana Juntar pontos Ganhe em suas compras: 5 pontos por real com Clube Livelo e 3 pontos por real demais clientes Compre e",
-        "ra empresas Encontre as melhores oportunidades de viagem com a Livelo! Destaques da Semana Juntar pontos Ganhe em suas compras: 5 pontos por real com Clube Livelo e 3 pontos por real demais clientes Compre e pontue Juntar pontos Ganhe em suas compras: 7 pontos por real com Clube Livelo e 2 pontos por real demais clientes Compre e pontue Juntar pontos Ganhe até 4 pontos por real no Shopping Seleção de o",
-        "as: 5 pontos por real com Clube Livelo e 3 pontos por real demais clientes Compre e pontue Juntar pontos Ganhe em suas compras: 7 pontos por real com Clube Livelo e 2 pontos por real demais clientes Compre e pontue Juntar pontos Ganhe até 4 pontos por real no Shopping Seleção de ofertas exclusiva do Clube Livelo Eu quero Usar pontos Ar e Ventilação com até 30% OFF Troque seus pontos e garanta dias mais",
-        "lube Livelo e 2 pontos por real demais clientes Compre e pontue Juntar pontos Ganhe até 4 pontos por real no Shopping Seleção de ofertas exclusiva do Clube Livelo Eu quero Usar pontos Ar e Ventilação com até 30% OFF Troque seus pontos e garanta dias mais frescos! Eu quero Juntar pontos Ganhe 6 pontos por real no Shopping São diversas categorias para você escolher! Eu quero Usar pontos Presentes de até"
+        "cado Livre e ganhe pontos Livelo. Compre e Pontue Compre e Pontue Criar Conta Fazer login Ofertas Trocar pontos Juntar pontos Shopping Livelo Viagens Clube Livelo Compra e Turbo Central de ajuda Para empresas Encontre as melhores oportunidades de viagem com a Livelo! Voos Hotéis Carros Pacotes Radar de Voos Ida e volta 1 viajante Econômica Exibir valor em: Pontos ou pontos + dinheiro Somente em dinheir",
+        "heiro Somente em dinheiro para juntar pontos Qual é a sua origem? Qual é o seu destino? Datas de ida e volta Buscar voos Encontre ingressos, seguros, transfers e outros produtos para a sua viagem! 2 hóspedes | 1 quarto Exibir valor em: Pontos ou pontos + dinheiro Somente em dinheiro para juntar pontos Destino Datas de entrada e saída Buscar hotéis Encontre ingressos, seguros, transfers e outros produtos p",
+        "or em: Pontos ou pontos + dinheiro Somente em dinheiro para juntar pontos Destino Datas de entrada e saída Buscar hotéis Encontre ingressos, seguros, transfers e outros produtos para a sua viagem! Devolver no mesmo local Exibir valor em: Pontos ou pontos + dinheiro Somente em dinheiro para juntar pontos Onde você quer retirar o carro? Datas Horários Buscar carros Encontre ingressos, seguros, transfers e o",
+        "ou pontos + dinheiro Somente em dinheiro para juntar pontos Onde você quer retirar o carro? Datas Horários Buscar carros Encontre ingressos, seguros, transfers e outros produtos para a sua viagem! Exibir valor em: Pontos ou pontos + dinheiro Somente em dinheiro para juntar pontos Qual é a sua origem? Qual é o seu destino? Datas de ida e volta Hóspedes Buscar pacotes Encontre ingressos, seguros, transfers"
       ],
       "observacao": "A página foi consultada, mas isso não confirma por si só uma promoção ativa."
     },
@@ -112,7 +112,7 @@
       "programa": "Esfera",
       "parceiro": "Esfera",
       "url": "https://www.esfera.com.vc/",
-      "consultado_em": "2026-12-03T08:07:09-03:00",
+      "consultado_em": "2026-12-04T05:43:07-03:00",
       "tipo": "pagina_oficial",
       "resultado": "consultado",
       "http_status": 200,
@@ -131,27 +131,111 @@
       "resultado": "consultado",
       "fontes": [
         {
-          "fonte": "Bing News RSS",
+          "fonte": "Google News RSS",
           "http_status": 200,
-          "pistas": 1
+          "pistas": 8
         }
       ],
       "tentativas": [
         {
-          "fonte": "Google News RSS",
-          "http_status": 429
+          "fonte": "Bing News RSS",
+          "erro": "ParseError: not well-formed (invalid token): line 1, column 41"
         }
       ],
       "candidatos": [
         {
           "consulta": "\"transferência bonificada\" milhas clube 2026",
-          "titulo": "Azul tem até 110% de bônus na Livelo; vale a pena?",
-          "publicador": "",
-          "publicado_em": "Tue, 05 May 2026 05:21:00 GMT",
-          "link_resultado": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b114d686d1b425fbc8a50cd1dabd7ed&url=https%3a%2f%2feconomia.ig.com.br%2fcolunas%2fpedemilha%2f2026-05-05%2fazul-livelo-110-bonus-transferencia-vale-a-pena.html&c=12526003473054225227&mkt=en-us",
-          "descricao": "O programa Azul Fidelidade abriu uma nova janela de transferência bonificada de pontos da Livelo, com bônus que pode chegar a 110%, até quinta-feira (7). A oferta pode ser interessante para quem já ...",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
-          "fonte_busca": "Bing News RSS",
+          "titulo": "Milheiro Smiles a partir de R$ 15,30 enviando pontos Livelo mais dinheiro com bônus - Melhores Destinos",
+          "publicador": "Melhores Destinos",
+          "publicado_em": "Wed, 25 Nov 2026 13:56:00 GMT",
+          "link_resultado": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQ190YjZBTmhSellaRjZhLTNVZ2JkZGwwZFJhYlNVc3ZCc1dZb3RBTmRWbHlpekJSTnM4ak9WUVgwQ3U4VGY1N3Z4dGtCdkFrc2tibDdjckdxLVBfTG5XaUJqOTdLeHFFZC1oTXdoMFU1dnBnT25YU0RLcTZrUFdjVjZyT0RtaG5VM3hWYndhdw?oc=5",
+          "descricao": "Milheiro Smiles a partir de R$ 15,30 enviando pontos Livelo mais dinheiro com bônus Melhores Destinos",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
+          "fonte_busca": "Google News RSS",
+          "status_validacao": "pendente",
+          "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
+        },
+        {
+          "consulta": "\"transferência bonificada\" milhas clube 2026",
+          "titulo": "Assine o Clube Smiles e ganhe 20.000 milhas na hora + 70% de bônus ao enviar pontos Esfera - Passageiro de Primeira",
+          "publicador": "Passageiro de Primeira",
+          "publicado_em": "Fri, 15 May 2026 07:00:00 GMT",
+          "link_resultado": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTWF6RVA0aWItU0JsbTNDeUloV01CeW9xSTA3SHlBU05tNkhBekFwSU4xQjRpM1hRWU1ZZ21wX3V5NVoyZl9Qa0dGNzBBRDJ2Vmp2NGUzQVZ5bFRIdHlTZ3pnVHNYanM4T1RZRDk1bVhQOGU3SmVMS0FqMEtseHIzZ3RKOHlDVm9aTU5aXzJpUThjd2hZc1lpWmFSRHVVM0VzNk5WcHhaWnRPMERZTC1GUEVrVDRSbWhWci16cWNn?oc=5",
+          "descricao": "Assine o Clube Smiles e ganhe 20.000 milhas na hora + 70% de bônus ao enviar pontos Esfera Passageiro de Primeira",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
+          "fonte_busca": "Google News RSS",
+          "status_validacao": "pendente",
+          "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
+        },
+        {
+          "consulta": "\"transferência bonificada\" milhas clube 2026",
+          "titulo": "Milheiro Smiles a partir de R$ 15,68 enviando pontos Livelo mais dinheiro com bônus - Melhores Destinos",
+          "publicador": "Melhores Destinos",
+          "publicado_em": "Mon, 10 Aug 2026 07:00:00 GMT",
+          "link_resultado": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSVhlNkp0ZGp0aDFGU2Q5Q1JoeVpaZDdlUjdNNEdDSVpYYTQxWEZLUjRBU0toc212cjVKT2xiRzVRUTJZX0lPZ09abGVwTDFGTVNnNi00UjJLN2ZMR05EUHVvSnRFNUthdHo3WkpiUlJRdE80d1l2X0hhQW5zbE1NUTl4N3k3SHJPT1hfWg?oc=5",
+          "descricao": "Milheiro Smiles a partir de R$ 15,68 enviando pontos Livelo mais dinheiro com bônus Melhores Destinos",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
+          "fonte_busca": "Google News RSS",
+          "status_validacao": "pendente",
+          "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
+        },
+        {
+          "consulta": "\"transferência bonificada\" milhas clube 2026",
+          "titulo": "Voltou! Smiles oferece até 365% de bônus na compra de milhas - Melhores Cartões",
+          "publicador": "Melhores Cartões",
+          "publicado_em": "Mon, 04 May 2026 07:00:00 GMT",
+          "link_resultado": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSG0za3E2Sm10c0lwbkpVNGRJWVItRkhkOHhTNGR2bjU3OXFFcFdFUkFSNkJWSUw5S2FLekhMYW1aMGgyaklvcV8tQ0xoWXlJbUVRcXdTbmZyZG5ZU2JPREpNRXg4dEV1UTBfNHpqZEIwOG5QVWRpeURIdTNfX0hVbHRhaw?oc=5",
+          "descricao": "Voltou! Smiles oferece até 365% de bônus na compra de milhas Melhores Cartões",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
+          "fonte_busca": "Google News RSS",
+          "status_validacao": "pendente",
+          "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
+        },
+        {
+          "consulta": "\"transferência bonificada\" milhas clube 2026",
+          "titulo": "Últimas horas para assinar o Clube Smiles e ganhar 15 mil milhas na hora - Passageiro de Primeira",
+          "publicador": "Passageiro de Primeira",
+          "publicado_em": "Sun, 22 Feb 2026 08:00:00 GMT",
+          "link_resultado": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRXJ3NW9WNzU1OEFJTHo1cFp0aWlJcWZqR1hqbHFQQ2hyWHd2UWRVb0UwZUE3R0xUVDB6Qkk3MnlmUHJvZGI5SEZUdTRzSVU2cW0wbS1mNERrR0tZZ0FXQVJRaTVMckgzUFkwY04tOThNUDZSNEh6cTYwRFZmZ2VrNzlPbks2cEdNdlN0eUt5ckFydmF2UlNZdTlGVGFOZHZ1VFNySG9kRVdkUQ?oc=5",
+          "descricao": "Últimas horas para assinar o Clube Smiles e ganhar 15 mil milhas na hora Passageiro de Primeira",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
+          "fonte_busca": "Google News RSS",
+          "status_validacao": "pendente",
+          "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
+        },
+        {
+          "consulta": "\"transferência bonificada\" milhas clube 2026",
+          "titulo": "Smiles oferece até 365% de bônus na compra de milhas - Melhores Cartões",
+          "publicador": "Melhores Cartões",
+          "publicado_em": "Mon, 20 Jul 2026 07:00:00 GMT",
+          "link_resultado": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9mMURxaFhCMGxVVk5vcjgwbTh6X1UzV1ViX3l4WEpiRUpNYkE0RzI4RHBvdmwxSW1CYkVTbGNrU19DVlloeHRSY2RfaTZjaFp5ZXcwTjNaVjlaaEl0WFdSRDBBNExNcUdCcnNFNTc2bTVka3cwTVBrOA?oc=5",
+          "descricao": "Smiles oferece até 365% de bônus na compra de milhas Melhores Cartões",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
+          "fonte_busca": "Google News RSS",
+          "status_validacao": "pendente",
+          "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
+        },
+        {
+          "consulta": "\"transferência bonificada\" milhas clube 2026",
+          "titulo": "Valor das milhas: qual o melhor preço para conseguir milhas Azul, Latam e Smiles em 2026? - Melhores Destinos",
+          "publicador": "Melhores Destinos",
+          "publicado_em": "Sat, 10 Jan 2026 08:00:00 GMT",
+          "link_resultado": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWVFYS2dWUFFTak1FS2RkWjRScE9TMEFOX0s5UFZIWkhWVEFjbzExWjBScW9MMVRHUWNDVGgxcTgwTDhFR2JEcEFadm9LSzZBQzJzVUd4UWdKNEwyMVRKVVRlSHFfdVlKb0E1SlFKbDROYTNmQlo4MXlwbVhxMC1KblhlaC1CVVk?oc=5",
+          "descricao": "Valor das milhas: qual o melhor preço para conseguir milhas Azul, Latam e Smiles em 2026? Melhores Destinos",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
+          "fonte_busca": "Google News RSS",
+          "status_validacao": "pendente",
+          "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
+        },
+        {
+          "consulta": "\"transferência bonificada\" milhas clube 2026",
+          "titulo": "Inédito! Smiles oferece até 375% de bônus na compra de milhas – milheiro a partir de R$ 16,84 - Melhores Cartões",
+          "publicador": "Melhores Cartões",
+          "publicado_em": "Wed, 15 Jul 2026 07:00:00 GMT",
+          "link_resultado": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYVcxNF9TcVVnUlkwS0Z6cmlueVNhUjVrd0FFOTd2UlZPdG4wMUVjRUhUb2NKcXNmbFdsNTM5V2R6VjVob1pwdk84V1lzcXZCR01rY2ZVdFJYbUtwN196TzhtTHdzNVYwSnlrc2ViX1BCVmxWSkdncW05QVBiSHFsaTdR?oc=5",
+          "descricao": "Inédito! Smiles oferece até 375% de bônus na compra de milhas – milheiro a partir de R$ 16,84 Melhores Cartões",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
+          "fonte_busca": "Google News RSS",
           "status_validacao": "pendente",
           "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
         }
@@ -164,15 +248,15 @@
         {
           "fonte": "Google News RSS",
           "http_status": 200,
-          "pistas": 4
-        },
-        {
-          "fonte": "Bing News RSS",
-          "http_status": 200,
-          "pistas": 0
+          "pistas": 3
         }
       ],
-      "tentativas": [],
+      "tentativas": [
+        {
+          "fonte": "Bing News RSS",
+          "erro": "ParseError: not well-formed (invalid token): line 1, column 41"
+        }
+      ],
       "candidatos": [
         {
           "consulta": "site:voeazul.com.br bônus transferência pontos clube Azul Fidelidade",
@@ -181,7 +265,7 @@
           "publicado_em": "Thu, 30 Jan 2025 13:10:28 GMT",
           "link_resultado": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB4dW9lM19RV01Ed094VzExLW8zc3dQTGprcVN4VFM5dVlEMW1ELUJqUUZBWjdYT0VSbFFzM0E4QV9VZzJ6RHlibWxoejhtT1U0dENpalZfU094M0U?oc=5",
           "descricao": "Transfira pontos Livelo: até 100% de bônus | VoeAzul Azul",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "Google News RSS",
           "status_validacao": "pendente",
           "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
@@ -193,7 +277,7 @@
           "publicado_em": "Thu, 06 Nov 2025 13:32:08 GMT",
           "link_resultado": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5zbmNTOEdUTkM3VFpPUk5ySWR0ZkVtcEFXRGhfZTJ1V01uUnlLVTc3VGlpY0pVdFZiZmtfNTgtNUtYRkQxVV8xRWtpU2h3VW14MURZdWpTTER4andjM2t6Nw?oc=5",
           "descricao": "Azul Friday: promoção de pontos, bônus e ofertas | Azul Fidelidade Azul",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "Google News RSS",
           "status_validacao": "pendente",
           "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
@@ -205,19 +289,7 @@
           "publicado_em": "Wed, 03 May 2023 20:54:23 GMT",
           "link_resultado": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBYazlkbEFjMWdXcF9BUjkxT2EweFVPTm01OEtObUNVMU8tS0JSVnFnZGZPcHhVVTM4eDFwU1hrS3BUcXZIMHBkc25oVXlDak9NUlRseHZIbk1jTmR1bHBlUVhPY3ZlTzBwV19WOHNfR2k?oc=5",
           "descricao": "Clube Azul Azul",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
-          "fonte_busca": "Google News RSS",
-          "status_validacao": "pendente",
-          "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
-        },
-        {
-          "consulta": "site:voeazul.com.br bônus transferência pontos clube Azul Fidelidade",
-          "titulo": "assinar o Clube Azul - Azul",
-          "publicador": "Azul",
-          "publicado_em": "Tue, 04 Nov 2025 03:10:56 GMT",
-          "link_resultado": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMmp0T0U0SUZmMGZ1VUV6NzdnV3VZZVhzcG8zUzhKSTR2aTFEbXl5cWZRQzhXalo2T2RIdGdSQVRhc3BLbjBManB4b2tOaDJEaW5idWR3MmRiem1rRndSTHZqbmNJT0tWMWVZUlpDWmkxWmpzeUFObzlzcUFISEU3WnkwSnlCZlBWWFE?oc=5",
-          "descricao": "assinar o Clube Azul Azul",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "Google News RSS",
           "status_validacao": "pendente",
           "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
@@ -231,7 +303,7 @@
         {
           "fonte": "Google News RSS",
           "http_status": 200,
-          "pistas": 4
+          "pistas": 5
         },
         {
           "fonte": "Bing News RSS",
@@ -248,7 +320,19 @@
           "publicado_em": "Wed, 04 Nov 2026 19:20:35 GMT",
           "link_resultado": "https://news.google.com/rss/articles/CBMib0FVX3lxTE40QlA4elk4enlsOHRDeGxxUTFjVURUSXVlbWJSekRsRm9heFdOay0tS1hVSWJTMFN5cVBHbmlKeVpIOW9kaWF6QU5TaUlhNnkwTzNxRkNvcS1qVVB6aE9HMEN0V2lSdXNJdzBwdHl6MA?oc=5",
           "descricao": "Clube Smiles Smiles",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
+          "fonte_busca": "Google News RSS",
+          "status_validacao": "pendente",
+          "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
+        },
+        {
+          "consulta": "site:smiles.com.br bônus transferência pontos Clube Smiles",
+          "titulo": "Benefícios Clube Smiles: conheça as vantagens - Smiles",
+          "publicador": "Smiles",
+          "publicado_em": "Wed, 19 May 2021 16:15:20 GMT",
+          "link_resultado": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBNd3ltdmVIZ0Fldy00a3Z1RWUwaUtSOW5sMEJ0ajl6ZS1ZbFQ1RmYxTG44MWZpUTZEUVBlZmhTX21tSTU0dm1zVTN6SlB6dFNyYjV6RHBSRE5GUGVtWUZpbkpnRUlqZw?oc=5",
+          "descricao": "Benefícios Clube Smiles: conheça as vantagens Smiles",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "Google News RSS",
           "status_validacao": "pendente",
           "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
@@ -257,10 +341,10 @@
           "consulta": "site:smiles.com.br bônus transferência pontos Clube Smiles",
           "titulo": "Milhas para quem é feito de viagens - Smiles - Smiles",
           "publicador": "Smiles",
-          "publicado_em": "Tue, 07 Jul 2026 03:25:37 GMT",
-          "link_resultado": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9vYm9ZYlo4Y0dEVTlZbExHNG9IS3hTLTFEdW9lbDVMZ3ViTTZ6ZFZOVGRTRklocVg3Wk5mT1FTOUYxQlZpeVFmZXFvNjgyQQ?oc=5",
+          "publicado_em": "Wed, 15 Mar 2006 23:47:53 GMT",
+          "link_resultado": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE0tdlhLZGxSSnpTMlRTUVNQVldsdFVELVAyUjl6d0Y2MHZ3UV9uclk1aFhIdXp1OFE1cE1yejBGNA?oc=5",
           "descricao": "Milhas para quem é feito de viagens - Smiles Smiles",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "Google News RSS",
           "status_validacao": "pendente",
           "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
@@ -272,7 +356,7 @@
           "publicado_em": "Tue, 30 Dec 2014 12:13:28 GMT",
           "link_resultado": "https://news.google.com/rss/articles/CBMiREFVX3lxTFB1eXc3U1h6dWVuZmpabDcyb0RreHlNVVpWRGhYMGFLZXpCS1VzZi1ZcFdfSGtMNzFrbjRsYzJkLTNOajIw?oc=5",
           "descricao": "Milhas para quem é feito de viagens Smiles",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "Google News RSS",
           "status_validacao": "pendente",
           "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
@@ -284,7 +368,7 @@
           "publicado_em": "Fri, 27 Nov 2026 13:00:00 GMT",
           "link_resultado": "https://news.google.com/rss/articles/CBMifkFVX3lxTE82VlFzRGNGdW5pb3VVZjZFYWhPWUxqaFZoOXpEcGl6VUxuT2Z0Z3JMOEd2ZEVYVVM0dDlSZXRIOG1oNzhHajR5cWdBc3liTGxHNFFERzRkdXdnRDRBTkpvWHRfYVVXTVJPTmVKNW9EZmo3OXJ2NWRzUFEwdWx1Zw?oc=5",
           "descricao": "Assine o Clube Smiles e descubra um novo modo de viajar com benefícios exclusivos! Smiles",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "Google News RSS",
           "status_validacao": "pendente",
           "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
@@ -310,24 +394,24 @@
       "candidatos": [
         {
           "consulta": "site:latampass.latam.com bônus transferência pontos clube LATAM Pass",
-          "titulo": "Cartão LATAM Pass Itaú: acumule milhas - LATAM Pass",
+          "titulo": "Acumule milhas e viaje mais - LATAM Pass",
           "publicador": "LATAM Pass",
-          "publicado_em": "Thu, 17 Sep 2026 14:05:59 GMT",
-          "link_resultado": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBPS1ptdWhGVFdzR1pRV2tSbHJzZFdSbjJfbDZSUUFRVU5BNVRFNUJFOHZxdlBkRDNFSF9rU1J2QXRjalNqUVl0NUV5UFpIeEJJN1c4NE81djRaQnh5?oc=5",
-          "descricao": "Cartão LATAM Pass Itaú: acumule milhas LATAM Pass",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "publicado_em": "Fri, 04 Sep 2026 08:40:43 GMT",
+          "link_resultado": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wYWdpc2FMVlB1SkdyRmNoMEFseUUwRGpydzFCRmdwTnNvUDc5RTNQMVpWRHNqNGVneFQ1aUFaWVNWMl9TVF9UZmliVGtDSXBHVTE3bzh3?oc=5",
+          "descricao": "Acumule milhas e viaje mais LATAM Pass",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "Google News RSS",
           "status_validacao": "pendente",
           "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
         },
         {
           "consulta": "site:latampass.latam.com bônus transferência pontos clube LATAM Pass",
-          "titulo": "Acumule milhas e viaje mais - LATAM Pass",
+          "titulo": "Cartão LATAM Pass Itaú: acumule milhas - LATAM Pass",
           "publicador": "LATAM Pass",
-          "publicado_em": "Mon, 14 Sep 2026 15:52:50 GMT",
-          "link_resultado": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9aVS1fVk1ScC1kM3dUQVBtckc4TkUtdUhXVDNVUUVBTERxQm1yemhHTnloSUlXaTZ3ckQ0dDQ3YkNjQmhlQ1Z4bzNJRm1oYTU0?oc=5",
-          "descricao": "Acumule milhas e viaje mais LATAM Pass",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "publicado_em": "Thu, 17 Sep 2026 14:05:59 GMT",
+          "link_resultado": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBPS1ptdWhGVFdzR1pRV2tSbHJzZFdSbjJfbDZSUUFRVU5BNVRFNUJFOHZxdlBkRDNFSF9rU1J2QXRjalNqUVl0NUV5UFpIeEJJN1c4NE81djRaQnh5?oc=5",
+          "descricao": "Cartão LATAM Pass Itaú: acumule milhas LATAM Pass",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "Google News RSS",
           "status_validacao": "pendente",
           "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
@@ -339,19 +423,7 @@
           "publicado_em": "Mon, 28 Sep 2026 13:07:17 GMT",
           "link_resultado": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBnQzh2YXd0Y3hta1NQYmVacV9NUERvUDk1RVhsT3hEcHpYZFVKZGFCeW1Ga01WWjg2TVZRajZxTjJUci1QV1pfWDZvNGdnc0lZalFrTXBKZk5jQXc0eDBTemlsVEtvSkZqSU1VeTlRZEEzczA?oc=5",
           "descricao": "Milhas extras com Sicredi LATAM Pass",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
-          "fonte_busca": "Google News RSS",
-          "status_validacao": "pendente",
-          "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
-        },
-        {
-          "consulta": "site:latampass.latam.com bônus transferência pontos clube LATAM Pass",
-          "titulo": "Transferir pontos para milhas - LATAM Pass",
-          "publicador": "LATAM Pass",
-          "publicado_em": "Tue, 08 Sep 2026 19:44:50 GMT",
-          "link_resultado": "https://news.google.com/rss/articles/CBMickFVX3lxTE80LXpVUGJVSEpnelo4ZXZJSlpKdG41MVFIUEdIbThPV0w4clB3bzJHTkd0TnBhX19jczI2eHBZQm53MzEyYmgydzVvOVVRYnAwM1h6bWt4UkVId1VtZER0SU5lTDZvNU04ZzNCV1FWaTVNQQ?oc=5",
-          "descricao": "Transferir pontos para milhas LATAM Pass",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "Google News RSS",
           "status_validacao": "pendente",
           "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
@@ -363,7 +435,7 @@
           "publicado_em": "Wed, 09 Sep 2026 02:48:28 GMT",
           "link_resultado": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9yZmJudFplbWpRTkF2ak9JblcyVVZ0ZmFHVmRibTIyVTVYV1hwTjhVdkwweGlzZnRhanhGbUtXSDhtWGsyaUxITnJIeDAyYmtKRXlHVnY4d2ZmeGhlOFhnWndVaF95LUxQN1RDY2ZPNy1PaEE?oc=5",
           "descricao": "Multiplicar milhas LATAM Pass",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "Google News RSS",
           "status_validacao": "pendente",
           "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
@@ -372,22 +444,34 @@
           "consulta": "site:latampass.latam.com bônus transferência pontos clube LATAM Pass",
           "titulo": "Acumule milhas e viaje mais - LATAM Pass",
           "publicador": "LATAM Pass",
-          "publicado_em": "Wed, 16 Sep 2026 14:22:21 GMT",
-          "link_resultado": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBSMFNDR3ItOUdhTE5YZWRKV3ZmWDl1UVZGNGM3Vms4cjNpMFlwWm04eWpCWmpEOFVaRjlqN3EzRWgtWUd5Skl0R0JFdmRIT2x1YXA0?oc=5",
+          "publicado_em": "Mon, 14 Sep 2026 15:52:50 GMT",
+          "link_resultado": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9aVS1fVk1ScC1kM3dUQVBtckc4TkUtdUhXVDNVUUVBTERxQm1yemhHTnloSUlXaTZ3ckQ0dDQ3YkNjQmhlQ1Z4bzNJRm1oYTU0?oc=5",
           "descricao": "Acumule milhas e viaje mais LATAM Pass",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "Google News RSS",
           "status_validacao": "pendente",
           "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
         },
         {
           "consulta": "site:latampass.latam.com bônus transferência pontos clube LATAM Pass",
-          "titulo": "Acumule milhas e viaje mais - LATAM Pass",
+          "titulo": "Pontos Qualificáveis e categorias Elite - LATAM Pass",
           "publicador": "LATAM Pass",
-          "publicado_em": "Fri, 04 Sep 2026 08:40:43 GMT",
-          "link_resultado": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wYWdpc2FMVlB1SkdyRmNoMEFseUUwRGpydzFCRmdwTnNvUDc5RTNQMVpWRHNqNGVneFQ1aUFaWVNWMl9TVF9UZmliVGtDSXBHVTE3bzh3?oc=5",
-          "descricao": "Acumule milhas e viaje mais LATAM Pass",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "publicado_em": "Tue, 08 Sep 2026 18:54:39 GMT",
+          "link_resultado": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE03Z0lzejhHcm1jSlFqcG91OEhqVWhxbldTc1RKeEFsaEdmbXd1UFo4SWEwLXdSREhTZjhJbDVkeHBROThBQ3VpNDIxdzl6YkJSNHgySVM0NXd6ZE40ODRqcmdMTkM?oc=5",
+          "descricao": "Pontos Qualificáveis e categorias Elite LATAM Pass",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
+          "fonte_busca": "Google News RSS",
+          "status_validacao": "pendente",
+          "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
+        },
+        {
+          "consulta": "site:latampass.latam.com bônus transferência pontos clube LATAM Pass",
+          "titulo": "Cartões LATAM Pass: acumule milhas - LATAM Pass",
+          "publicador": "LATAM Pass",
+          "publicado_em": "Sun, 06 Sep 2026 22:22:01 GMT",
+          "link_resultado": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBPbTdKU2Q5eERnMHJPN0Ryem44QmlkczdQeWRWb082RTBMVjNpV0x6S25ueWd4RWhMQ0MxTkZtUVNNbFN2WWs4TXR4QlFJUzBzSDlwZUhwWUhXYzRXWDE3Y2xlTjNDaTlqaF9UT3hsRllJVlN0MEVv?oc=5",
+          "descricao": "Cartões LATAM Pass: acumule milhas LATAM Pass",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "Google News RSS",
           "status_validacao": "pendente",
           "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
@@ -418,19 +502,7 @@
           "publicado_em": "Tue, 03 Jun 2025 18:56:56 GMT",
           "link_resultado": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBb0xROVhsM2QtYUdyRFJ4cmU0V2xkS2lCS0tOeEliUTJMYzN3U2V5Y2VkckhCQURwSEV2VzU4ejdRNDVlbFJSZFprX1BLeWp1MkNXbTlQTHM2WHc?oc=5",
           "descricao": "Transfira pontos Livelo para milhas: LATAM, Smiles, Azul e +10 Livelo",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
-          "fonte_busca": "Google News RSS",
-          "status_validacao": "pendente",
-          "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
-        },
-        {
-          "consulta": "site:livelo.com.br transferência bonificada milhas",
-          "titulo": "Transfira seus Pontos Livelo para Smiles e Aproveite Benefícios Exclusivos - Livelo",
-          "publicador": "Livelo",
-          "publicado_em": "Fri, 23 May 2025 09:48:46 GMT",
-          "link_resultado": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4weWNfMGFIVHAyenhzYmdoUjBuRExrTGt5U18xOUJjNlFqc0ZJZkhiWV9WSTdOZ08wR01vLWlqd2hDNkVVZUsyNXJCT0tjUWZnODN4WHlzbjliZnZUcERveWNhenQ3T0IwTTFld0V4bldUWjlv?oc=5",
-          "descricao": "Transfira seus Pontos Livelo para Smiles e Aproveite Benefícios Exclusivos Livelo",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "Google News RSS",
           "status_validacao": "pendente",
           "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
@@ -442,7 +514,7 @@
           "publicado_em": "Fri, 23 May 2025 09:07:41 GMT",
           "link_resultado": "https://news.google.com/rss/articles/CBMickFVX3lxTFBoeXU1WFhMQUs2bzFrVkx3QVBuU1l1bW5sQ1oyanhmY2ZtZTc1U0VmZVV4cnFxX2kyczZPaThwQ0t2U3JQVVpOY3cyOUdMTTNNaWNQeDhwZWxiYmRXTFB1SW5GeS05LUZPU3lEQnEwUUczZw?oc=5",
           "descricao": "Transferindo para Azul Fidelidade Livelo",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "Google News RSS",
           "status_validacao": "pendente",
           "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
@@ -454,7 +526,7 @@
           "publicado_em": "Tue, 02 Aug 2016 19:33:48 GMT",
           "link_resultado": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFAwQ240QXVQYVZGRnl6a2hWOXZTc2lxS0hNcWlBTVVrV2F1a25BTHA0eVozYkw3UXY2RzN2STJiNA?oc=5",
           "descricao": "Livelo: Programa de Pontos e Milhas Livelo",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "Google News RSS",
           "status_validacao": "pendente",
           "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
@@ -466,7 +538,7 @@
           "publicado_em": "Mon, 13 Sep 2021 13:28:25 GMT",
           "link_resultado": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5lakZiUWhzUU1LaDR5Mjc4VGdSQmdETmt5QjhtTnRiOTNJMjkta2NoQ1I0eE5BTmhybWU5MDgtR3NfalloV2c?oc=5",
           "descricao": "Clube Livelo: planos a partir de R$ 47,41 /mês com pontos todo mês Livelo",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "Google News RSS",
           "status_validacao": "pendente",
           "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
@@ -478,31 +550,43 @@
           "publicado_em": "Sun, 01 Jun 2025 02:55:05 GMT",
           "link_resultado": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9wSFN4ZGcxSWZqTzZBUlBxX3UtMjFaRGdhdjFuc1VvQ1AtczJuQnRnRnhackpWQ1lsb1V4SmZyR1llbzJDVmZ5enpoNEJkXzdnTlc1X3U0cC0xbGlJcGNQNllVNGdlV1p4LW5uRk5RaTAtN0htYXc?oc=5",
           "descricao": "Compre na Mercado Livre e acumule pontos Livelo Livelo",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "Google News RSS",
           "status_validacao": "pendente",
           "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
         },
         {
           "consulta": "site:livelo.com.br transferência bonificada milhas",
-          "titulo": "Compre na Magalu e acumule pontos Livelo - Livelo",
+          "titulo": "Shopping Livelo: Compre com Pontos - Livelo",
           "publicador": "Livelo",
-          "publicado_em": "Sat, 10 May 2025 23:56:51 GMT",
-          "link_resultado": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4tc0prNXVVTjZDbGFJRkszNUI3VVYxRklHcDMxUTBPaXcxWXdsdGJCQ2ZBd0ZGNXlxWDNHS09FWEhMalQ2TkwwMy1URUhQMDVlZTYtTXlFX2VPdFFvTUFnZzItN3lsQzVtUnkzSg?oc=5",
-          "descricao": "Compre na Magalu e acumule pontos Livelo Livelo",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "publicado_em": "Mon, 12 Dec 2022 15:44:01 GMT",
+          "link_resultado": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB1UFc4N3ZTdFVrN2VjUXJaY0ZoVExxUUR4bVJObndwdnl2TWdhN2VhR2I0Yk95eGdQQXpwNkJ4Nlo0Q0tuQmRCTFFB?oc=5",
+          "descricao": "Shopping Livelo: Compre com Pontos Livelo",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "Google News RSS",
           "status_validacao": "pendente",
           "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
         },
         {
           "consulta": "site:livelo.com.br transferência bonificada milhas",
-          "titulo": "Compre na Booking com e acumule pontos Livelo - Livelo",
+          "titulo": "Junte pontos Livelo com o Nubank - Livelo",
           "publicador": "Livelo",
-          "publicado_em": "Sun, 11 May 2025 00:55:08 GMT",
-          "link_resultado": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1mcEhvQXpFVm43Ry1LbkgtcnpHR3lPdER6ZmdtSHFONXA1V3lkemZWbVM3bDREdUpnSkdodE5CVWVMNE1qU09uSGZnMko3bUlBalRTaUduLU5GT2FLLUxydzVoVEVacnRpU292YmFn?oc=5",
-          "descricao": "Compre na Booking com e acumule pontos Livelo Livelo",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "publicado_em": "Mon, 28 Sep 2026 16:56:38 GMT",
+          "link_resultado": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9GeVpVSUxpaUYyaC14V0U0U3JCdzR1WWZNSnpjYnpISzdEekZRYjlxU3F0dkhfY2dqYmlONnpFYWhVTzN3RDEycFdDRWphS0l4akFUTlFSSXRmUG4teUQxQ2Y5R3o?oc=5",
+          "descricao": "Junte pontos Livelo com o Nubank Livelo",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
+          "fonte_busca": "Google News RSS",
+          "status_validacao": "pendente",
+          "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
+        },
+        {
+          "consulta": "site:livelo.com.br transferência bonificada milhas",
+          "titulo": "Compre na Pontofrio e acumule pontos Livelo - Livelo",
+          "publicador": "Livelo",
+          "publicado_em": "Mon, 19 May 2025 15:40:18 GMT",
+          "link_resultado": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBtVnJHZ2JPX0Fram85UllIVXVPU2lPN29wTnJvcHBHVzVxMEVQbG9GWmRhOV9lNmk5ZlNiNnFsOHducDlZSDduY3gtUnVaWjhwdFQzX2JOcTk3RTNVdE5TWWFPT1hfcXpUMXpGeDRnNkM?oc=5",
+          "descricao": "Compre na Pontofrio e acumule pontos Livelo Livelo",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "Google News RSS",
           "status_validacao": "pendente",
           "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
@@ -516,7 +600,7 @@
         {
           "fonte": "Google News RSS",
           "http_status": 200,
-          "pistas": 5
+          "pistas": 3
         },
         {
           "fonte": "Bing News RSS",
@@ -528,60 +612,36 @@
       "candidatos": [
         {
           "consulta": "site:esfera.com.vc transferência bonificada milhas",
+          "titulo": "Transferir para Smiles - Esfera",
+          "publicador": "Esfera",
+          "publicado_em": "Thu, 17 Oct 2019 22:29:04 GMT",
+          "link_resultado": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9DcENiejRIV3NHY0lLRXZyYkFTR25hbFd2dEl6UTd1aUtLWVotOTlpaE5Rc2VzUmRUaE9nalJyN2dnUFpONnMwcnF0X20tbUlaeVdtY21NZE4?oc=5",
+          "descricao": "Transferir para Smiles Esfera",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
+          "fonte_busca": "Google News RSS",
+          "status_validacao": "pendente",
+          "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
+        },
+        {
+          "consulta": "site:esfera.com.vc transferência bonificada milhas",
           "titulo": "Esfera: O programa de pontos e recompensas do Santander - Esfera",
           "publicador": "Esfera",
           "publicado_em": "Mon, 14 Oct 2019 00:55:39 GMT",
           "link_resultado": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFB1Z0VQeGFvaWwxbnJHb1JzSlZaMGx3Q0Y2Q0J6Q2ViQk1KZ3Y2cGlEMl9ma1pvVWEtS0ZmRVhobw?oc=5",
           "descricao": "Esfera: O programa de pontos e recompensas do Santander Esfera",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "Google News RSS",
           "status_validacao": "pendente",
           "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
         },
         {
           "consulta": "site:esfera.com.vc transferência bonificada milhas",
-          "titulo": "Clube Esfera - esfera.com.vc",
-          "publicador": "esfera.com.vc",
+          "titulo": "Clube Esfera - Esfera",
+          "publicador": "Esfera",
           "publicado_em": "Mon, 07 Dec 2020 15:50:30 GMT",
           "link_resultado": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5TMmd6UzNubXhYR0ZFZFRUMHkxT1pBOHdHMEF3UUZSVFdWdlYtUmdfX3BxaC1zcHNhN3c0QmRUaFBiY2pyQkE?oc=5",
-          "descricao": "Clube Esfera esfera.com.vc",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
-          "fonte_busca": "Google News RSS",
-          "status_validacao": "pendente",
-          "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
-        },
-        {
-          "consulta": "site:esfera.com.vc transferência bonificada milhas",
-          "titulo": "Transferir para LATAM Pass - esfera.com.vc",
-          "publicador": "esfera.com.vc",
-          "publicado_em": "Thu, 25 Apr 2024 05:31:39 GMT",
-          "link_resultado": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvNUtfQjhzM2M3QmxnajdwVEZ6TllPMjlfU21fcjdOUXhoYzh4NDJZY2RpakNVcXM1eHFHUlRDWmNzN1IwMWozS2pHazBoejNDcWIzYWN3ZmJiR2pOT1E?oc=5",
-          "descricao": "Transferir para LATAM Pass esfera.com.vc",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
-          "fonte_busca": "Google News RSS",
-          "status_validacao": "pendente",
-          "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
-        },
-        {
-          "consulta": "site:esfera.com.vc transferência bonificada milhas",
-          "titulo": "Transferir para Azul - Esfera",
-          "publicador": "Esfera",
-          "publicado_em": "Fri, 07 Jun 2024 20:19:37 GMT",
-          "link_resultado": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE84ZnA4dXJ4Q0N4Uk1iZUtVd2ZjMTRwbUVXTFctR3ExV1BTbEVmUDdJQXBPUHFTcFN3OEZkaU5CZWw1M2xOa0RGYTJvQV85d1lKcEpNT1RfR1pLallDWlNyUVZJTG4?oc=5",
-          "descricao": "Transferir para Azul Esfera",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
-          "fonte_busca": "Google News RSS",
-          "status_validacao": "pendente",
-          "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
-        },
-        {
-          "consulta": "site:esfera.com.vc transferência bonificada milhas",
-          "titulo": "Transferir para Flying Blue - Esfera",
-          "publicador": "Esfera",
-          "publicado_em": "Mon, 08 Sep 2025 16:36:58 GMT",
-          "link_resultado": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Ya1FMVTVTbzA3bHFUSmU4Qk4yWndwRmJ5T3ZDcW1RcTRTaWNHeFRybGlkR3lsRmpDdjJlZ1NaX2xNcndUWEdZakFSVFRLMC1aXzZBVEFvb1p0Q0JZYkpn?oc=5",
-          "descricao": "Transferir para Flying Blue Esfera",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "descricao": "Clube Esfera Esfera",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "Google News RSS",
           "status_validacao": "pendente",
           "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
@@ -596,14 +656,14 @@
           "fonte": "Google News RSS",
           "http_status": 200,
           "pistas": 8
-        },
-        {
-          "fonte": "Bing News RSS",
-          "http_status": 200,
-          "pistas": 3
         }
       ],
-      "tentativas": [],
+      "tentativas": [
+        {
+          "fonte": "Bing News RSS",
+          "erro": "ParseError: not well-formed (invalid token): line 1, column 41"
+        }
+      ],
       "candidatos": [
         {
           "consulta": "bônus transferência pontos milhas assinantes clube outubro 2026",
@@ -612,7 +672,7 @@
           "publicado_em": "Fri, 18 Sep 2026 07:00:00 GMT",
           "link_resultado": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9aZFlYV1Btb3BJTF83VWg1WlFnWXkwdVAtR0RCVDFoOXRyLWVTNmx1aFNkMnRfTTJkNGUweHNLd2dDQTVZVVVlLURWTHZtdUgzWEZtQjh1cjhrbWtlQ3BKQ2dqdkphWEt1azY5N05wa0RBNlVhMzFaaGRLZw?oc=5",
           "descricao": "Prorrogado! Smiles oferece até 80% de bônus na transferência de pontos Livelo Melhores Destinos",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "Google News RSS",
           "status_validacao": "pendente",
           "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
@@ -624,31 +684,7 @@
           "publicado_em": "Thu, 08 Oct 2026 07:00:00 GMT",
           "link_resultado": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbnM4LUpvcDRMVnZqYUJfcUp3MmY4UURIMmp3aDBOSElBOF9NUjFxV2RLT1IxcUk0eGVZbjBEQU1OUVlvM29XN2ZzTjhueXNMcHpRNG9BWFE3WHdoNmVzRWRsdFZrZjZKalhGV250cnBBVEtpek5ZOW5SREpQYWNjbTlnVk5XRXBqVFVXRXFIc0xGRWdDUjZYOTVkOEtaQWszQzYtZzNHeGQ?oc=5",
           "descricao": "Smiles oferece até 80% de bônus nas transferências de pontos do Banestes Passageiro de Primeira",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
-          "fonte_busca": "Google News RSS",
-          "status_validacao": "pendente",
-          "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
-        },
-        {
-          "consulta": "bônus transferência pontos milhas assinantes clube outubro 2026",
-          "titulo": "Smiles oferece até 70% de bônus nas transferências de pontos do Banco do Nordeste - Passageiro de Primeira",
-          "publicador": "Passageiro de Primeira",
-          "publicado_em": "Thu, 08 Oct 2026 07:00:00 GMT",
-          "link_resultado": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNkkxdjJVbFFiZUVyUTRNaTVQYkdMa1k2MjRuRDdGRHFMNGJTanQ5R21jOEVzSVhENVVoX2d5UE1vVm5GQ1dQV3FIWEFHQXpSaWM1WTRKMV9pOWdjc2NzRUhmQTdmNER0Sy02VGNwck9XVE9vRUdscjJJRTI2NTFwSk55VnBtZmFkOGpIcXgwREQ4LVVNM05TUWQzVGdUVUI5WGIw?oc=5",
-          "descricao": "Smiles oferece até 70% de bônus nas transferências de pontos do Banco do Nordeste Passageiro de Primeira",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
-          "fonte_busca": "Google News RSS",
-          "status_validacao": "pendente",
-          "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
-        },
-        {
-          "consulta": "bônus transferência pontos milhas assinantes clube outubro 2026",
-          "titulo": "Smiles oferece até 70% de bônus nas transferências de pontos do Uau CAIXA - Passageiro de Primeira",
-          "publicador": "Passageiro de Primeira",
-          "publicado_em": "Fri, 09 Oct 2026 07:00:00 GMT",
-          "link_resultado": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObVNHRnpfaTd0aThhM1BtUEJyUmVjY0pibW1PVmZTOFpjM0pmSjh4Vk5QR3IzRVJWT291VU1pS1A0cDVYR2xhRk80aUtzbEVFajBVOTgwcjlaaFo4R29UOUpXbngwXzBxNTU0ZGRiVWJDdnpMVUc1c09FVUZKb0Jmd05jMzVTd1laWGs0eWlBZkl6b0VReUFCeUxCUExveW9NZnFCVk9KNTVZcXVJ?oc=5",
-          "descricao": "Smiles oferece até 70% de bônus nas transferências de pontos do Uau CAIXA Passageiro de Primeira",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "Google News RSS",
           "status_validacao": "pendente",
           "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
@@ -660,7 +696,7 @@
           "publicado_em": "Tue, 20 Oct 2026 07:00:00 GMT",
           "link_resultado": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1lWDhoVm94SkFUaGdCdnNOZXE2b1lPUDZ6UUxmaDRCVDVzZzg5WlVYMlRSZHNCWUdaSzF3TGFRWTZkWE9vTVlmckhXOVo1dmNFTTlEZjNrbzhxUDJGMW1MS1ZuRzUxOU9JbEs4N2RaZU1mSXlPeWhaQ2FB?oc=5",
           "descricao": "Azul oferece até 100% de bônus na transferência de pontos Livelo Melhores Destinos",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "Google News RSS",
           "status_validacao": "pendente",
           "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
@@ -672,68 +708,56 @@
           "publicado_em": "Fri, 09 Oct 2026 07:00:00 GMT",
           "link_resultado": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5CUmxheV81clZaTmV1SjMwbVlmdlpqb2NwbDJvb2p4Sl8wVGRjYTlFZDEzLW9oVC1kSXU1SGs4OTNqeTF3U0ZYRW8yOVFoV2JvWG1GbUkzY3F5OWlYdkJ5TGtTWERubzE0WmltY3dXOW9BQ2lVWUE?oc=5",
           "descricao": "Smiles oferece até 70% de bônus na transferência de pontos UAU Caixa Melhores Cartões",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "Google News RSS",
           "status_validacao": "pendente",
           "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
         },
         {
           "consulta": "bônus transferência pontos milhas assinantes clube outubro 2026",
-          "titulo": "Smiles oferece até 80% de bônus nas transferências de pontos do Itaú - Passageiro de Primeira",
+          "titulo": "Pré Black Friday! Envie milhas Smiles para o ALL Accor com até 25% de bônus - Passageiro de Primeira",
           "publicador": "Passageiro de Primeira",
-          "publicado_em": "Thu, 13 Aug 2026 07:00:00 GMT",
-          "link_resultado": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTmdKem1rQV9USlZEWUxYRXhRSHJSUHJlQVAtLTVDbnZnaE9EbVB4YV9PQlFJUm40MFdTSDlEZkhwdFJTY3FDOVNBX1lxWHNUZWFhTVFZU3A5Z2RCWkU1UGc4SDVNd29jVWhZVFd5SVNDazFEVTZoQ3M3bDhwS2pHcDNIMVdqT3k2UG9OVlpsanE?oc=5",
-          "descricao": "Smiles oferece até 80% de bônus nas transferências de pontos do Itaú Passageiro de Primeira",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "publicado_em": "Mon, 26 Oct 2026 07:00:00 GMT",
+          "link_resultado": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSFZybFJXVXNBMzdrb3duVENwcFF3cU02dFdUZC1VM19JaVRNNE1tVW9SZENUaXoxWWs5b0FMVlh3OTQ4ZXc3MUhMOW45SzgzLW45aWJpVTgzcm9JTWkyNEdCQkNjM28ta3Q1Ync5UkpqazNBb3BsVTBjNXg1OUczSy1abkdJbGFQSnAwQUdsSzgzdFI0N0NyNENKVV9YT2ljY0VnU25jNkgxVFk?oc=5",
+          "descricao": "Pré Black Friday! Envie milhas Smiles para o ALL Accor com até 25% de bônus Passageiro de Primeira",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "Google News RSS",
           "status_validacao": "pendente",
           "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
         },
         {
           "consulta": "bônus transferência pontos milhas assinantes clube outubro 2026",
-          "titulo": "Smiles oferece até 80% de bônus na transferência de pontos do Itaú - Melhores Destinos",
+          "titulo": "Cartões Latam Pass: prorrogado acúmulo turbinado de milhas para assinantes do Clube - Melhores Cartões",
+          "publicador": "Melhores Cartões",
+          "publicado_em": "Fri, 02 Oct 2026 07:00:00 GMT",
+          "link_resultado": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNndnaGh3eHZxRGIxa1FTU2RnZjhiZGQxamxhdXV3dnc1QVdveXM4VGx1SzZwdFo1SzBCTUp2YmVmM2R2blZVVEludmJiMjU5VzRiLXJ1UXFCeWlpVThNbVRDY2hwNG1KQTg5RVF0YWd6YnJRaklKWmtrVllmd0xvN3FhZEpfRFhFQmRkOGptc1JCOVhvX0ZmQmxDNndhdGwy?oc=5",
+          "descricao": "Cartões Latam Pass: prorrogado acúmulo turbinado de milhas para assinantes do Clube Melhores Cartões",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
+          "fonte_busca": "Google News RSS",
+          "status_validacao": "pendente",
+          "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
+        },
+        {
+          "consulta": "bônus transferência pontos milhas assinantes clube outubro 2026",
+          "titulo": "Prorrogado! Smiles oferece até 70% de bônus nas transferências de pontos dos cartões de crédito - Passageiro de Primeira",
+          "publicador": "Passageiro de Primeira",
+          "publicado_em": "Fri, 23 Oct 2026 07:00:00 GMT",
+          "link_resultado": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZThUMlJCQWN4MXlUMXBfeV9wVkxoRmpVUHBFTTQ1VEYzbnpZLTN1S2ZOMnR0NWZ4dmR2M19WS0djWkJlV2lWMDA5aDdrUmxfZ2lmUzJkRFRlNlE1VWxRRm5jM2llclFzSXVZelRmLV9wanN5cURsX2JER3RZcWRxVjVhQ3pxMng1UWVINk5DeW96SnZXTWVCZXg1TjRscFZrUXZDNnZIcWhLRVhzNDMyQndMOWVUUEJqcVhaR2R2SVdRZ3VGd1daSg?oc=5",
+          "descricao": "Prorrogado! Smiles oferece até 70% de bônus nas transferências de pontos dos cartões de crédito Passageiro de Primeira",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
+          "fonte_busca": "Google News RSS",
+          "status_validacao": "pendente",
+          "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
+        },
+        {
+          "consulta": "bônus transferência pontos milhas assinantes clube outubro 2026",
+          "titulo": "Ganhe até 120% de bônus na transferência de pontos Livelo para o Azul Fidelidade - Melhores Destinos",
           "publicador": "Melhores Destinos",
-          "publicado_em": "Thu, 13 Aug 2026 07:00:00 GMT",
-          "link_resultado": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBzTDFHZXhyR1Y0V1F5cTUybGswekFjazA3NVd6ekJvNnpYNFk0QklwRWpxMzJzTDQ1VVVlS1JCS3Vnc0ZVb1R4b3JobDBrWTNPcy1Lb0diX3RzWjQ1TGFQTXNkRW45YmZjVGthaTFhc3pPQ2Z6MC1HaQ?oc=5",
-          "descricao": "Smiles oferece até 80% de bônus na transferência de pontos do Itaú Melhores Destinos",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "publicado_em": "Tue, 08 Sep 2026 07:00:00 GMT",
+          "link_resultado": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA0bkVCMHFYRmdqSno5RkVWQlVOZlpEYjZwSGV3VTBRMEIwcXVkbndWUEdIQzVZLV9waTcwdE1ZRXN1QzJmX2doWjdTUFROSnRkaFN1NVpRaExNM1Nxa1gxdkdzS3UyRzQ0RjBkb2NRdG5uMGh0Mmh3a1RR?oc=5",
+          "descricao": "Ganhe até 120% de bônus na transferência de pontos Livelo para o Azul Fidelidade Melhores Destinos",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "Google News RSS",
-          "status_validacao": "pendente",
-          "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
-        },
-        {
-          "consulta": "bônus transferência pontos milhas assinantes clube outubro 2026",
-          "titulo": "Livelo dá 25% de bônus na transferência para o Latam Pass",
-          "publicador": "",
-          "publicado_em": "Thu, 22 Oct 2026 03:01:00 GMT",
-          "link_resultado": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b114d71038b4faaa1b18c63d8510b5b&url=https%3a%2f%2feconomia.ig.com.br%2fcolunas%2fpedemilha%2f2026-10-22%2flivelo-latam-pass-transferencia-bonificada-25.html&c=14380945743876226474&mkt=en-us",
-          "descricao": "Quem quiser enviar pontos da Livelo para o Latam Pass tem até as 23h59 (horário de Brasília) de sexta-feira (23) para ganhar 25% de milhas extras na transferência. A promoção prevê um bônus adicional ...",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
-          "fonte_busca": "Bing News RSS",
-          "status_validacao": "pendente",
-          "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
-        },
-        {
-          "consulta": "bônus transferência pontos milhas assinantes clube outubro 2026",
-          "titulo": "Livelo e Esfera abrem a temporada de ofertas da Black Friday",
-          "publicador": "",
-          "publicado_em": "Tue, 03 Nov 2026 07:08:00 GMT",
-          "link_resultado": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b114d71038b4faaa1b18c63d8510b5b&url=https%3a%2f%2feconomia.ig.com.br%2fcolunas%2fpedemilha%2f2026-11-03%2fblack-friday-livelo-esfera.html&c=2388345460225301140&mkt=en-us",
-          "descricao": "A Black Friday de 2026 começou a movimentar os programas de fidelidade bem antes da última sexta-feira de novembro. Livelo e Esfera anteciparam as campanhas com oportunidades para acumular pontos em ...",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
-          "fonte_busca": "Bing News RSS",
-          "status_validacao": "pendente",
-          "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
-        },
-        {
-          "consulta": "bônus transferência pontos milhas assinantes clube outubro 2026",
-          "titulo": "LATAM Pass faz 7 anos com bônus de até 80 mil milhas",
-          "publicador": "",
-          "publicado_em": "Mon, 14 Sep 2026 12:46:00 GMT",
-          "link_resultado": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b114d71038b4faaa1b18c63d8510b5b&url=https%3a%2f%2fwww.msn.com%2fpt-br%2fdinheiro%2fgeral%2flatam-pass-faz-7-anos-com-b%25C3%25B4nus-de-at%25C3%25A9-80-mil-milhas%2far-AA2ccRm3&c=6362490706693086199&mkt=en-us",
-          "descricao": "O LATAM Pass completa sete anos no Brasil em 30 de setembro e lançou uma campanha de aniversário com benefícios para os clientes. A ação começou nesta segunda-feira (14) e reúne promoções para quem ...",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
-          "fonte_busca": "Bing News RSS",
           "status_validacao": "pendente",
           "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
         }
@@ -747,14 +771,14 @@
           "fonte": "Google News RSS",
           "http_status": 200,
           "pistas": 0
-        },
-        {
-          "fonte": "Bing News RSS",
-          "http_status": 200,
-          "pistas": 0
         }
       ],
-      "tentativas": [],
+      "tentativas": [
+        {
+          "fonte": "Bing News RSS",
+          "erro": "ParseError: not well-formed (invalid token): line 1, column 41"
+        }
+      ],
       "candidatos": []
     },
     {
@@ -776,12 +800,12 @@
       "candidatos": [
         {
           "consulta": "C6 Átomos transferência bonificada milhas outubro 2026",
-          "titulo": "Smiles e C6 Bank: ganhe até 80% de bônus na transferência de pontos - Melhores Cartões",
-          "publicador": "Melhores Cartões",
-          "publicado_em": "Thu, 24 Sep 2026 07:00:00 GMT",
-          "link_resultado": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB2MmxRRWl2ZHlid090V2lFaXdNS3E0Vnk3NmVKcXVQTHZZcUtZTGQ4QWNXOEI0LXJobWFaSDI2TTVpZDlxZEJuYVFSbmdIUnF2S2tKTGVPc1d1aVpUX0pHREg5NEFYS0RFQmxzQkFXSDlGa2pqc00wTw?oc=5",
-          "descricao": "Smiles e C6 Bank: ganhe até 80% de bônus na transferência de pontos Melhores Cartões",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "titulo": "C6 Bank e LATAM Pass: transfira pontos e ganhe 25% de bônus - Pontos pra Voar",
+          "publicador": "Pontos pra Voar",
+          "publicado_em": "Wed, 14 Oct 2026 07:00:00 GMT",
+          "link_resultado": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQzNzVGF2MERGNnhjcGg0VlZiZFBSWEJFMW1MNUM1N19fQjZDWldnUkdzcm1CWmlRUG9YWXNSREVLbzJnR2VLWTB4TXRPTFRaYUFBTFpGTTNFQTduV2R5clhDeHdRc1lKd05TX3RvZ0hPRy13cGpsbjZPVmZ3Y1UtMS1rT25ic3ZaUS1SRUVDNA?oc=5",
+          "descricao": "C6 Bank e LATAM Pass: transfira pontos e ganhe 25% de bônus Pontos pra Voar",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "Google News RSS",
           "status_validacao": "pendente",
           "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
@@ -793,7 +817,19 @@
           "publicado_em": "Fri, 31 Jul 2026 07:00:00 GMT",
           "link_resultado": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeTVoTnhfaklsamR1aktLdGNxelNMTGJIb3BTbTVtVXlvZVVBMkw5VVhDR1NPczlZeExueEFsTlBrQ25aN1RqZUNjOEZnMjlmRjlGSlRUU25hcDl0OU01MHh3UjN5Q0lzYV9ETWJuWVNtOUY3RnlOc04tejZKUklscXJlUQ?oc=5",
           "descricao": "Como acumular milhas no TAP Miles&Go em 2026? Passageiro de Primeira",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
+          "fonte_busca": "Google News RSS",
+          "status_validacao": "pendente",
+          "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
+        },
+        {
+          "consulta": "C6 Átomos transferência bonificada milhas outubro 2026",
+          "titulo": "Smiles e C6 Bank: ganhe até 80% de bônus na transferência de pontos - Melhores Cartões",
+          "publicador": "Melhores Cartões",
+          "publicado_em": "Thu, 24 Sep 2026 07:00:00 GMT",
+          "link_resultado": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB2MmxRRWl2ZHlid090V2lFaXdNS3E0Vnk3NmVKcXVQTHZZcUtZTGQ4QWNXOEI0LXJobWFaSDI2TTVpZDlxZEJuYVFSbmdIUnF2S2tKTGVPc1d1aVpUX0pHREg5NEFYS0RFQmxzQkFXSDlGa2pqc00wTw?oc=5",
+          "descricao": "Smiles e C6 Bank: ganhe até 80% de bônus na transferência de pontos Melhores Cartões",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "Google News RSS",
           "status_validacao": "pendente",
           "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
@@ -805,7 +841,19 @@
           "publicado_em": "Thu, 18 Jun 2026 19:26:39 GMT",
           "link_resultado": "https://news.google.com/rss/articles/CBMickFVX3lxTE1wZUJRc295UklDWkpQVzBqTEpmbnFFQ1JHSFJvS0NIcFlzSzJzdHNQX2ZTVjNyWTY0OVpDR2pkNk5mTmp0NWF3ZU5uRkE2QWUtQWxUdDRRR1VVckNqZENSQ2hHSmw4aGVXYVVIeHBxc05zdw?oc=5",
           "descricao": "Milheiro Livelo em 2026: qual o melhor preço para conseguir pontos e economizar na viagem? Melhores Destinos",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
+          "fonte_busca": "Google News RSS",
+          "status_validacao": "pendente",
+          "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
+        },
+        {
+          "consulta": "C6 Átomos transferência bonificada milhas outubro 2026",
+          "titulo": "LATAM Pass e C6 Bank com 25% de bônus na transferência de pontos + milhas extras - Pontos pra Voar",
+          "publicador": "Pontos pra Voar",
+          "publicado_em": "Mon, 16 Nov 2026 08:00:00 GMT",
+          "link_resultado": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeG43Yk50cGVFUE50bmRKcmZKVjlCaEg3cUJWUHZhVzNZRVpfSERnOFdFS3daOGdHOXdwdGNJMTI1SEFkVnhvZlpjclFIdVk5aUk1a2VQbHBNYVc1YXlyYkRsNS1UOEZHOTZSY1JPRk5vYVlYc3ZlR3g5U2VFTWh4S0VaSEJGSVJJWkxFVkI0VUV3YzhOeHFjUlpVU05FdlU?oc=5",
+          "descricao": "LATAM Pass e C6 Bank com 25% de bônus na transferência de pontos + milhas extras Pontos pra Voar",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "Google News RSS",
           "status_validacao": "pendente",
           "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
@@ -817,7 +865,7 @@
           "publicado_em": "Tue, 06 Oct 2026 07:00:00 GMT",
           "link_resultado": "https://news.google.com/rss/articles/CBMid0FVX3lxTE12b3V5S1U0UVg2aURrdlRaX3czYlZpem9kMEdMZUNiX21KYXh2M29JeGJyR0toY19VUlhWUTZtdDhMUHA4YkNEeGpwRGRUVnZnajhhNk1SNzFIZzdLanlMRzdXWWZVR0ZBZmk5Z2tHT2xZd1QxYUNV?oc=5",
           "descricao": "Azul Fidelidade e C6 Bank: ganhe até 100% de bônus na transferência de pontos Melhores Cartões",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "Google News RSS",
           "status_validacao": "pendente",
           "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
@@ -829,7 +877,7 @@
           "publicado_em": "Tue, 06 Oct 2026 07:00:00 GMT",
           "link_resultado": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNEVlN1RhajVVS3pZcjFlSXp0VE5Xc081blluSnhmaVZZYy03QlJfRXFzU2Zhby1wT3NuOTNBX2FhMjZDLVRhOVQ0V3BxT0hGUmxTRnFzNVpDOGdtYnFuSnBXblZKcnNVY24xc3JCYW5OWEY2d3kzdDI5MjA2Q0RQWG9Mdm5lVUR6NjhfWEpaREZKTEpDNGthVF9ITVRnLXB2dGtyT0lR?oc=5",
           "descricao": "Azul oferece até 100% de bônus nas transferências de pontos do C6 Bank Passageiro de Primeira",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "Google News RSS",
           "status_validacao": "pendente",
           "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
@@ -841,31 +889,7 @@
           "publicado_em": "Tue, 11 Aug 2026 07:00:00 GMT",
           "link_resultado": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9CVnJQVW9MQXVIcGR3cXdXU3VRUk9KdF9WeFE0bm1oZm02SnI1bGNsWWV3QXVYSUx0eE1HeGpUTTU1VllrT1FiV0dORjJzeUVkX2xBUXVsUTMzT2JVQTNpT1EwRV81d2lmUWZ5Z1JMSE1Kc1d6QXRzTjY0YzBQZEU?oc=5",
           "descricao": "Os 10 melhores programas de pontos em 2026: confira! iDinheiro",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
-          "fonte_busca": "Google News RSS",
-          "status_validacao": "pendente",
-          "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
-        },
-        {
-          "consulta": "C6 Átomos transferência bonificada milhas outubro 2026",
-          "titulo": "Azul oferece até 90% de bônus na transferência de pontos do C6 Bank - Melhores Cartões",
-          "publicador": "Melhores Cartões",
-          "publicado_em": "Mon, 20 Oct 2025 07:00:00 GMT",
-          "link_resultado": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9HS0Qzc1hSbnBva2ZKMVdNVF9RYkxSN0E0TTltbnMzVlc0YWVMRDExWEpzWjNKZ1B1dG53a0x4WXVrOTdSbHBXVGY2Qzc3YWZ6M0lVclNXNi10QmNXcTFGR3RheFF4U0VDTmtRWFQ2cFgyRTRpWXdvdg?oc=5",
-          "descricao": "Azul oferece até 90% de bônus na transferência de pontos do C6 Bank Melhores Cartões",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
-          "fonte_busca": "Google News RSS",
-          "status_validacao": "pendente",
-          "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
-        },
-        {
-          "consulta": "C6 Átomos transferência bonificada milhas outubro 2026",
-          "titulo": "Como transferir pontos Átomos para o TAP Miles&Go - Passageiro de Primeira",
-          "publicador": "Passageiro de Primeira",
-          "publicado_em": "Fri, 22 Dec 2023 08:00:00 GMT",
-          "link_resultado": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNekVFajdQU3VFaElQTWQ1dTZudVhYempzLXlhd3ExVXp5S3JEUDhRT0p1NmUzeUFVanZjZGRQTkdXR2FvZC1ZV2paWVg3SDV4cDc0c1VPMlpQX3MyNGZRRGN5LU1Yek9CY21Bb0laRGFGbi1lN3Q4Z09hRzhDbFJLSDZBLXhSSW1xSUE?oc=5",
-          "descricao": "Como transferir pontos Átomos para o TAP Miles&Go Passageiro de Primeira",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "Google News RSS",
           "status_validacao": "pendente",
           "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
@@ -880,14 +904,14 @@
           "fonte": "Google News RSS",
           "http_status": 200,
           "pistas": 8
-        },
-        {
-          "fonte": "Bing News RSS",
-          "http_status": 200,
-          "pistas": 8
         }
       ],
-      "tentativas": [],
+      "tentativas": [
+        {
+          "fonte": "Bing News RSS",
+          "erro": "ParseError: not well-formed (invalid token): line 1, column 41"
+        }
+      ],
       "candidatos": [
         {
           "consulta": "site:melhoresdestinos.com.br/milhas transferência bonificada milhas outubro 2026",
@@ -896,7 +920,7 @@
           "publicado_em": "Wed, 28 Oct 2026 07:00:00 GMT",
           "link_resultado": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hS2xCcDZzSGdxdGNkTFViZUxqdUZLMFZXSC0yQWZ6ODFWNFRCelBBVW9Ubnk5SnFPNGJsdE91Qksyak4yYi10aU5KNkVwdVRjZTY4YW9PcFJHLTFFMXBaQW04ZThvU2cwMk9qWXQtdVFfdw?oc=5",
           "descricao": "Smiles oferece até 70% de bônus na transferência de pontos do cartão de crédito 28/10/26 Melhores Destinos",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "Google News RSS",
           "status_validacao": "pendente",
           "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
@@ -908,7 +932,7 @@
           "publicado_em": "Fri, 18 Sep 2026 07:00:00 GMT",
           "link_resultado": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9aZFlYV1Btb3BJTF83VWg1WlFnWXkwdVAtR0RCVDFoOXRyLWVTNmx1aFNkMnRfTTJkNGUweHNLd2dDQTVZVVVlLURWTHZtdUgzWEZtQjh1cjhrbWtlQ3BKQ2dqdkphWEt1azY5N05wa0RBNlVhMzFaaGRLZw?oc=5",
           "descricao": "Prorrogado! Smiles oferece até 80% de bônus na transferência de pontos Livelo Melhores Destinos",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "Google News RSS",
           "status_validacao": "pendente",
           "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
@@ -920,19 +944,7 @@
           "publicado_em": "Thu, 22 Oct 2026 07:00:00 GMT",
           "link_resultado": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5jcW1vZlZidS1hM0U3SDVCZVZBcU9VZ2d3bU9POU91aXVWdXVZaG5KRTlyNjVaeFBoeXJJajBaaHNTckpHYkNYMExzZ3FzYlVpbEhpbEIzSGJoR1dmblJHZjEzTEItZmhWc3NOdmdCVTZVQkNDeEFaMTBYQkg?oc=5",
           "descricao": "Muito bom! Latam Pass oferece 25% de bônus na transferência de pontos Livelo Melhores Destinos",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
-          "fonte_busca": "Google News RSS",
-          "status_validacao": "pendente",
-          "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
-        },
-        {
-          "consulta": "site:melhoresdestinos.com.br/milhas transferência bonificada milhas outubro 2026",
-          "titulo": "Último dia! Latam Pass oferece 25% de bônus na transferência de pontos do cartão de crédito - Melhores Destinos",
-          "publicador": "Melhores Destinos",
-          "publicado_em": "Sat, 31 Oct 2026 07:00:00 GMT",
-          "link_resultado": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBVamNPOTBaSmZKd3h1STVXVjE2LUJWTWkxWTl2YUR0c2h1TDJveFFDUFFqUndVdFlhZ0x0STBVcUJoN2hNYTlsRTBSdHZkNG9fR0JzbkhnQS11XzU2LVlXYXQwMFR5bzd3cUh0dl9Sb2JMbHc5Q284ay00QmFmcEE?oc=5",
-          "descricao": "Último dia! Latam Pass oferece 25% de bônus na transferência de pontos do cartão de crédito Melhores Destinos",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "Google News RSS",
           "status_validacao": "pendente",
           "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
@@ -944,7 +956,19 @@
           "publicado_em": "Wed, 30 Sep 2026 07:00:00 GMT",
           "link_resultado": "https://news.google.com/rss/articles/CBMickFVX3lxTE51NDNEZkdOWE1CT0l4MkhyMnFBV2Z5SFQ1M1RCbTVOS21PM25hLUdsNHoyRDFjZGsyNXYtdjU5ZUhjVWtZd0ZkMjNnMEVJR1dKMjNuVW41Tld6c21sWkxkcUN1S1dDUU1RYkJaYkJBQmluZw?oc=5",
           "descricao": "Prorrogado! Até 70% de bônus na transferência de pontos do cartão de crédito para a Smiles Melhores Destinos",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
+          "fonte_busca": "Google News RSS",
+          "status_validacao": "pendente",
+          "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
+        },
+        {
+          "consulta": "site:melhoresdestinos.com.br/milhas transferência bonificada milhas outubro 2026",
+          "titulo": "Último dia! Latam Pass oferece 25% de bônus na transferência de pontos do cartão de crédito - Melhores Destinos",
+          "publicador": "Melhores Destinos",
+          "publicado_em": "Sat, 31 Oct 2026 07:00:00 GMT",
+          "link_resultado": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBVamNPOTBaSmZKd3h1STVXVjE2LUJWTWkxWTl2YUR0c2h1TDJveFFDUFFqUndVdFlhZ0x0STBVcUJoN2hNYTlsRTBSdHZkNG9fR0JzbkhnQS11XzU2LVlXYXQwMFR5bzd3cUh0dl9Sb2JMbHc5Q284ay00QmFmcEE?oc=5",
+          "descricao": "Último dia! Latam Pass oferece 25% de bônus na transferência de pontos do cartão de crédito Melhores Destinos",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "Google News RSS",
           "status_validacao": "pendente",
           "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
@@ -956,7 +980,19 @@
           "publicado_em": "Thu, 22 Oct 2026 07:00:00 GMT",
           "link_resultado": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdnEtRWZyZ20ydDFNT252UXdlNXNVa2k3WlZUQjB2dlZJY2JHYjVFaUo5YmJVUlc4b1h0NC1qVVFyTmNGa2FnbGEzSFJmREZJbWNINzZFNVplU1RBQnJCNFBhVjQtdVFMa1VwcFN2dVV1Vm84S2NrZFAzR1JLOGJoQVVBS0l2c3VnT1E?oc=5",
           "descricao": "Milheiro Latam Pass por R$ 23,99: envie pontos Livelo com bônus usando pontos mais dinheiro Melhores Destinos",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
+          "fonte_busca": "Google News RSS",
+          "status_validacao": "pendente",
+          "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
+        },
+        {
+          "consulta": "site:melhoresdestinos.com.br/milhas transferência bonificada milhas outubro 2026",
+          "titulo": "Azul oferece até 100% de bônus na transferência de pontos Livelo - Melhores Destinos",
+          "publicador": "Melhores Destinos",
+          "publicado_em": "Tue, 20 Oct 2026 07:00:00 GMT",
+          "link_resultado": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1lWDhoVm94SkFUaGdCdnNOZXE2b1lPUDZ6UUxmaDRCVDVzZzg5WlVYMlRSZHNCWUdaSzF3TGFRWTZkWE9vTVlmckhXOVo1dmNFTTlEZjNrbzhxUDJGMW1MS1ZuRzUxOU9JbEs4N2RaZU1mSXlPeWhaQ2FB?oc=5",
+          "descricao": "Azul oferece até 100% de bônus na transferência de pontos Livelo Melhores Destinos",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "Google News RSS",
           "status_validacao": "pendente",
           "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
@@ -968,116 +1004,8 @@
           "publicado_em": "Mon, 26 Oct 2026 07:00:00 GMT",
           "link_resultado": "https://news.google.com/rss/articles/CBMicEFVX3lxTE04Si1pWWpKYVpMTkdiMUxJMVJwbncweFpVZGFnUGEtN1dEc3RFc1ZQTzR1WVJjTUNJMktOajBNQl91R081RzFoeVpMcXhSMU5LNDFDNDd1VzF3QkVPSFExUE1tVy1SM2kxZUFfMlVsWnk?oc=5",
           "descricao": "Azul oferece até 100% de bônus na transferência de pontos do cartão de credito Melhores Destinos",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "Google News RSS",
-          "status_validacao": "pendente",
-          "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
-        },
-        {
-          "consulta": "site:melhoresdestinos.com.br/milhas transferência bonificada milhas outubro 2026",
-          "titulo": "Último dia! Azul oferece até 120% de bônus na transferência de pontos Livelo - Melhores Destinos",
-          "publicador": "Melhores Destinos",
-          "publicado_em": "Thu, 10 Sep 2026 07:00:00 GMT",
-          "link_resultado": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5BUFAzR1BOY1NwN09KNl85WUNMSmhLWE50dXpVc3hibkpJQ1N0Qk9BelVCeERLaE83Vlh3LW10SVNRb0s0X1BSblA1VVlGTTQyWWp4Zl9rV05lZ0Z6V2ttaWFNTTkzem9STmxOUWZNem4xTlB6dXpUYmJYVjU?oc=5",
-          "descricao": "Último dia! Azul oferece até 120% de bônus na transferência de pontos Livelo Melhores Destinos",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
-          "fonte_busca": "Google News RSS",
-          "status_validacao": "pendente",
-          "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
-        },
-        {
-          "consulta": "site:melhoresdestinos.com.br/milhas transferência bonificada milhas outubro 2026",
-          "titulo": "Muito bom! Voos diretos da Air Canada para Buenos Aires a partir de R$ 222 ou 18 mil pontos Azul o trecho mais taxas",
-          "publicador": "",
-          "publicado_em": "Wed, 25 Nov 2026 10:21:00 GMT",
-          "link_resultado": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b114d7594ba40528b5c396a1e73f102&url=https%3a%2f%2fwww.melhoresdestinos.com.br%2fmilhas%2fvoos-air-canada-argentina-nov26&c=16142122082792350732&mkt=en-us",
-          "descricao": "Nova oportunidade para conseguir seus voos para a Argentina no precinho! O Azul Pelo Mundo está com passagens aéreas para Buenos Aires a partir de 18.500 pontos Azul ou R$ 222,93 o trecho + taxas ...",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
-          "fonte_busca": "Bing News RSS",
-          "status_validacao": "pendente",
-          "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
-        },
-        {
-          "consulta": "site:melhoresdestinos.com.br/milhas transferência bonificada milhas outubro 2026",
-          "titulo": "Valor das milhas: qual o melhor preço para conseguir milhas Azul, Latam e Smiles em 2026?",
-          "publicador": "",
-          "publicado_em": "Sat, 01 Aug 2026 02:00:00 GMT",
-          "link_resultado": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b114d7594ba40528b5c396a1e73f102&url=https%3a%2f%2fwww.melhoresdestinos.com.br%2fmilhas%2fvalor-milheiro-azul-latam-smiles-2026&c=18317501249079420076&mkt=en-us",
-          "descricao": "Já passamos da metade de 2026 e, assim como o ano, também não podemos ficar parados. Por isso, chegou a hora de atualizar o nosso cálculo para usar as milhas para viajar mais gastando cada vez menos!",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
-          "fonte_busca": "Bing News RSS",
-          "status_validacao": "pendente",
-          "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
-        },
-        {
-          "consulta": "site:melhoresdestinos.com.br/milhas transferência bonificada milhas outubro 2026",
-          "titulo": "Milheiro Latam Pass por R$ 23,99: envie pontos Livelo com bônus usando pontos mais dinheiro",
-          "publicador": "",
-          "publicado_em": "Thu, 22 Oct 2026 03:15:00 GMT",
-          "link_resultado": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b114d7594ba40528b5c396a1e73f102&url=https%3a%2f%2fwww.melhoresdestinos.com.br%2fmilhas%2flatam-pass-livelo-pontos-dinheiro-out26&c=12129989130755076367&mkt=en-us",
-          "descricao": "Começou mais uma promoção entre Livelo e Latam Pass! E, se tem transferência bonificada, tem oportunidade de conseguir o milheiro a baixo custo no carrinho. Dessa vez, ao utilizar a opção de ...",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
-          "fonte_busca": "Bing News RSS",
-          "status_validacao": "pendente",
-          "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
-        },
-        {
-          "consulta": "site:melhoresdestinos.com.br/milhas transferência bonificada milhas outubro 2026",
-          "titulo": "Milheiro por R$ 23,99! Transfira da Livelo para o Latam Pass com bônus usando pontos mais dinheiro",
-          "publicador": "",
-          "publicado_em": "Thu, 16 Apr 2026 02:59:00 GMT",
-          "link_resultado": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b114d7594ba40528b5c396a1e73f102&url=https%3a%2f%2fwww.melhoresdestinos.com.br%2fmilhas%2fpontos-dinheiro-latam-livelo-abr26&c=15662542942587312200&mkt=en-us",
-          "descricao": "Para quem estava esperando, finalmente chegou uma promoção de transferência bonificada de pontos Livelo para o Latam Pass (confira aqui). A oferta é válida somente hoje e, quem utilizar a opção pontos ...",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
-          "fonte_busca": "Bing News RSS",
-          "status_validacao": "pendente",
-          "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
-        },
-        {
-          "consulta": "site:melhoresdestinos.com.br/milhas transferência bonificada milhas outubro 2026",
-          "titulo": "Nordeste com Smiles! Voos da Gol para João Pessoa a partir de R$ 276 ou 18 mil milhas o trecho mais taxas",
-          "publicador": "",
-          "publicado_em": "Wed, 29 Jul 2026 10:12:00 GMT",
-          "link_resultado": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b114d7594ba40528b5c396a1e73f102&url=https%3a%2f%2fwww.melhoresdestinos.com.br%2fmilhas%2fpassagens-smiles-joao-pessoa-jul26&c=4449792111257701216&mkt=en-us",
-          "descricao": "Que tal curtir as belas praias de João Pessoa? A Smiles está com bons preços de passagens aéreas para a capital da Paraíba a partir de 18.100 milhas ou R$ 276,93 o trecho + taxas aeroportuárias. São ...",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
-          "fonte_busca": "Bing News RSS",
-          "status_validacao": "pendente",
-          "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
-        },
-        {
-          "consulta": "site:melhoresdestinos.com.br/milhas transferência bonificada milhas outubro 2026",
-          "titulo": "Receba as ofertas mais quentes no seu e-mail",
-          "publicador": "",
-          "publicado_em": "Sun, 07 Sep 2025 17:00:00 GMT",
-          "link_resultado": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b114d7594ba40528b5c396a1e73f102&url=https%3a%2f%2fwww.melhoresdestinos.com.br%2fmilhas%2fpage%2f44&c=14187213965454967482&mkt=en-us",
-          "descricao": "Se tem promoção de transferência bonificada na área, tem condição boa para comprar milhas mais baratas, ainda que de maneira indireta! A Smiles está oferecendo até 90% de bônus na transferência de ...",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
-          "fonte_busca": "Bing News RSS",
-          "status_validacao": "pendente",
-          "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
-        },
-        {
-          "consulta": "site:melhoresdestinos.com.br/milhas transferência bonificada milhas outubro 2026",
-          "titulo": "Receba as ofertas mais quentes no seu e-mail",
-          "publicador": "",
-          "publicado_em": "Sun, 08 Aug 2010 17:00:00 GMT",
-          "link_resultado": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b114d7594ba40528b5c396a1e73f102&url=https%3a%2f%2fwww.melhoresdestinos.com.br%2fmilhas%2fpage%2f10&c=7183107643037248209&mkt=en-us",
-          "descricao": "Boa oportunidade para você conhecer a Nova Zelândia! Encontramos passagens aéreas para Auckland por 116.190 milhas Latam Pass o trecho + taxas, com saídas do Rio ...",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
-          "fonte_busca": "Bing News RSS",
-          "status_validacao": "pendente",
-          "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
-        },
-        {
-          "consulta": "site:melhoresdestinos.com.br/milhas transferência bonificada milhas outubro 2026",
-          "titulo": "Smiles e Livelo – envie pontos mais dinheiro com bônus e consiga o milheiro a partir de R$ 15,53",
-          "publicador": "",
-          "publicado_em": "Wed, 11 Feb 2026 02:57:00 GMT",
-          "link_resultado": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b114d7594ba40528b5c396a1e73f102&url=https%3a%2f%2fwww.melhoresdestinos.com.br%2fmilhas%2fsmiles-livelo-pontos-dinheiro-70-bonus-fev26&c=11157926556619544119&mkt=en-us",
-          "descricao": "A Smiles está com uma promoção – exclusiva para assinantes do Clube/clientes Diamante – que oferece 70% de bônus no envio de pontos do cartão de crédito, incluindo Livelo! E, se tem oferta de ...",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
-          "fonte_busca": "Bing News RSS",
           "status_validacao": "pendente",
           "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
         }
@@ -1108,7 +1036,7 @@
         {
           "fonte": "Google News RSS",
           "http_status": 200,
-          "pistas": 8
+          "pistas": 7
         },
         {
           "fonte": "Bing News RSS",
@@ -1125,7 +1053,7 @@
           "publicado_em": "Mon, 30 Nov 2026 15:40:12 GMT",
           "link_resultado": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOblFkMm9GbTVBS3JpMHlZMmtfbVFfbVI3bHZIc1E2SXBjYWxNU3RRN2N1elNSTXp5ekVRLUJRaG11ZGQxVDhfd1BTVVJfT2NMaHZNcVVLbEFHQTlpa0FWcDJnRWJjWkQ0aFBWQ29obUpuVG9udkgwOUFfWll5UkRmV0FyWHBnZE5Yd0Zzamd6NkdWMVFuc29sTklxSDNBZlNwb0JSY1N5cW5pQVQyX21ZWUJn?oc=5",
           "descricao": "Último dia para ganhar até 55 mil milhas bônus solicitando o cartão GOL Smiles Passageiro de Primeira",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "Google News RSS",
           "status_validacao": "pendente",
           "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
@@ -1137,19 +1065,19 @@
           "publicado_em": "Mon, 26 Oct 2026 07:00:00 GMT",
           "link_resultado": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSFZybFJXVXNBMzdrb3duVENwcFF3cU02dFdUZC1VM19JaVRNNE1tVW9SZENUaXoxWWs5b0FMVlh3OTQ4ZXc3MUhMOW45SzgzLW45aWJpVTgzcm9JTWkyNEdCQkNjM28ta3Q1Ync5UkpqazNBb3BsVTBjNXg1OUczSy1abkdJbGFQSnAwQUdsSzgzdFI0N0NyNENKVV9YT2ljY0VnU25jNkgxVFk?oc=5",
           "descricao": "Pré Black Friday! Envie milhas Smiles para o ALL Accor com até 25% de bônus Passageiro de Primeira",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "Google News RSS",
           "status_validacao": "pendente",
           "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
         },
         {
           "consulta": "site:passageirodeprimeira.com transferência bonificada milhas outubro 2026",
-          "titulo": "Smiles oferece até 80% de bônus nas transferências de pontos do Banestes - Passageiro de Primeira",
+          "titulo": "LATAM Friday oferece passagens promocionais a partir de 2 mil milhas + taxas - Passageiro de Primeira",
           "publicador": "Passageiro de Primeira",
-          "publicado_em": "Thu, 08 Oct 2026 07:00:00 GMT",
-          "link_resultado": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbnM4LUpvcDRMVnZqYUJfcUp3MmY4UURIMmp3aDBOSElBOF9NUjFxV2RLT1IxcUk0eGVZbjBEQU1OUVlvM29XN2ZzTjhueXNMcHpRNG9BWFE3WHdoNmVzRWRsdFZrZjZKalhGV250cnBBVEtpek5ZOW5SREpQYWNjbTlnVk5XRXBqVFVXRXFIc0xGRWdDUjZYOTVkOEtaQWszQzYtZzNHeGQ?oc=5",
-          "descricao": "Smiles oferece até 80% de bônus nas transferências de pontos do Banestes Passageiro de Primeira",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "publicado_em": "Sat, 28 Nov 2026 12:40:20 GMT",
+          "link_resultado": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPd0xaWmt0RjdXMTVkLWk0Sk5NZDlHSTlFVHJFNENobDBpNndLa2I0VTV0Q1N3WnpqTzg5Q2htNko1M3U3SFV2SlRfeXYtS214b2dBSGVnUnY5RzU1MWZQanhrLWJsWTZudlNna0puMDRraTRYaGVvMzRQeVhrVmtBQ2lQMzNHRWp2Yk1mWEJPVHI4Wm5KX1o1WGpnMVBSRk1sTnlRZHI1Rll1clhM?oc=5",
+          "descricao": "LATAM Friday oferece passagens promocionais a partir de 2 mil milhas + taxas Passageiro de Primeira",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "Google News RSS",
           "status_validacao": "pendente",
           "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
@@ -1161,7 +1089,7 @@
           "publicado_em": "Fri, 23 Oct 2026 07:00:00 GMT",
           "link_resultado": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZThUMlJCQWN4MXlUMXBfeV9wVkxoRmpVUHBFTTQ1VEYzbnpZLTN1S2ZOMnR0NWZ4dmR2M19WS0djWkJlV2lWMDA5aDdrUmxfZ2lmUzJkRFRlNlE1VWxRRm5jM2llclFzSXVZelRmLV9wanN5cURsX2JER3RZcWRxVjVhQ3pxMng1UWVINk5DeW96SnZXTWVCZXg1TjRscFZrUXZDNnZIcWhLRVhzNDMyQndMOWVUUEJqcVhaR2R2SVdRZ3VGd1daSg?oc=5",
           "descricao": "Prorrogado! Smiles oferece até 70% de bônus nas transferências de pontos dos cartões de crédito Passageiro de Primeira",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "Google News RSS",
           "status_validacao": "pendente",
           "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
@@ -1173,7 +1101,19 @@
           "publicado_em": "Mon, 26 Oct 2026 07:00:00 GMT",
           "link_resultado": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORjZMWmpRQXo1cnlGSmFVSnB5dVdLTTR4ckVSX01LNWhlT2pyTFpPdE5Qc2NXaG16ZU1MZENHNTU4ckRrLUt6OE1VVEVVd2VMeW14YUNsX0ROME9JanhPVkFvdG83R0NKZEJjQW9jb0puNG9RcU9nQ2ljWFpfNlJJS1IzNTVTRkVRcXRmanIxQUhMaTVzRWlNLUp2ZDJuMEVTMlpGdndqSk1DRXc?oc=5",
           "descricao": "TAP Miles&Go oferece 20% de bônus nas transferências de pontos da Revolut Passageiro de Primeira",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
+          "fonte_busca": "Google News RSS",
+          "status_validacao": "pendente",
+          "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
+        },
+        {
+          "consulta": "site:passageirodeprimeira.com transferência bonificada milhas outubro 2026",
+          "titulo": "Smiles oferece até 80% de bônus nas transferências de pontos do Banestes - Passageiro de Primeira",
+          "publicador": "Passageiro de Primeira",
+          "publicado_em": "Thu, 08 Oct 2026 07:00:00 GMT",
+          "link_resultado": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbnM4LUpvcDRMVnZqYUJfcUp3MmY4UURIMmp3aDBOSElBOF9NUjFxV2RLT1IxcUk0eGVZbjBEQU1OUVlvM29XN2ZzTjhueXNMcHpRNG9BWFE3WHdoNmVzRWRsdFZrZjZKalhGV250cnBBVEtpek5ZOW5SREpQYWNjbTlnVk5XRXBqVFVXRXFIc0xGRWdDUjZYOTVkOEtaQWszQzYtZzNHeGQ?oc=5",
+          "descricao": "Smiles oferece até 80% de bônus nas transferências de pontos do Banestes Passageiro de Primeira",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "Google News RSS",
           "status_validacao": "pendente",
           "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
@@ -1185,31 +1125,7 @@
           "publicado_em": "Tue, 20 Oct 2026 07:00:00 GMT",
           "link_resultado": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUG9WaUVDNXlqY3U2T1BIbTQ4UkpLa3FLOVhLMkVMUEtYN0ZlWVp4TzJ0TjVMOHpTbnFNbkNoeHNlcTZ6SnJFeTBqd21jOWlMYklQX3MydFV2SEVTVG5qZy0tTFJHbjVDem5KeTNmNDdBU2ZCRzRMaGJ5UVN5QTl3c05rdG5SR0VUSVpfMFR5Zm1XTTQwMURkNEZ4WXlKdDE5VzlDYWFB?oc=5",
           "descricao": "Azul Fidelidade oferece até 100% de bônus nas transferências da Livelo Passageiro de Primeira",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
-          "fonte_busca": "Google News RSS",
-          "status_validacao": "pendente",
-          "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
-        },
-        {
-          "consulta": "site:passageirodeprimeira.com transferência bonificada milhas outubro 2026",
-          "titulo": "LATAM Pass oferece 25% de bônus nas transferências de pontos do BB Empresas - Passageiro de Primeira",
-          "publicador": "Passageiro de Primeira",
-          "publicado_em": "Mon, 19 Oct 2026 07:00:00 GMT",
-          "link_resultado": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQlg3SmdRMWFTZkhHZ0pORzhTZXQ1M0Vzc1phSEN1MExjZXY3cUNXTXhSSzlYUDZYZGRnbUotRHJNMHV2YkN6bzF5T0NDbElnUzJla3pHLTY3SDM3QldtZ3JxendNRTZGWFhPRVBsdVYxWHBVSjB6aTlvT21vaTRUSzBpNnJwU094YkRSaXdnNGtLYm9vWVBVdXE5OGNQODh0c21mdlNFbGFTY1VNQ3hr?oc=5",
-          "descricao": "LATAM Pass oferece 25% de bônus nas transferências de pontos do BB Empresas Passageiro de Primeira",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
-          "fonte_busca": "Google News RSS",
-          "status_validacao": "pendente",
-          "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
-        },
-        {
-          "consulta": "site:passageirodeprimeira.com transferência bonificada milhas outubro 2026",
-          "titulo": "Último dia! Smiles oferece até 70% de bônus nas transferências de pontos dos cartões de crédito - Passageiro de Primeira",
-          "publicador": "Passageiro de Primeira",
-          "publicado_em": "Thu, 22 Oct 2026 07:00:00 GMT",
-          "link_resultado": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQkdjT3FhR0ZZaXhNd3hwemk3MHRmSE53M2djTlQyTlJDa0hmSlNoLV93S0FJbHlVdXpUZDQ2UWhzQXdvOWRWQl9rOEhoYVA4TVpFbUhJdmlUenlCWFdwTnMzN0lwSlNzaHBIVUpFUU5YWldNSnBTZF8zTzYzVkJwYUMya3VtQm9LR3JIdml3Ql9heXlvOERKd0d1QmJDTFpuTVk3dHdTV29LRktlRmZXQURVQW5ldUxSUUE?oc=5",
-          "descricao": "Último dia! Smiles oferece até 70% de bônus nas transferências de pontos dos cartões de crédito Passageiro de Primeira",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "Google News RSS",
           "status_validacao": "pendente",
           "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
@@ -1219,9 +1135,9 @@
           "titulo": "Quer participar da transferência bonificada? Assine agora o Clube Smiles e ainda ganhe 15 mil milhas",
           "publicador": "",
           "publicado_em": "Thu, 13 Mar 2025 14:16:00 GMT",
-          "link_resultado": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b114d78e5d84a6ea52a79bdb1608400&url=https%3a%2f%2fpassageirodeprimeira.com%2fquer-participar-da-transferencia-bonificada-assine-agora-o-clube-smiles-e-ainda-ganhe-15-mil-milhas%2f&c=4597842180363707756&mkt=en-us",
+          "link_resultado": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b127d38ad894eaf8788e2fc599631ec&url=https%3a%2f%2fpassageirodeprimeira.com%2fquer-participar-da-transferencia-bonificada-assine-agora-o-clube-smiles-e-ainda-ganhe-15-mil-milhas%2f&c=4597842180363707756&mkt=en-us",
           "descricao": "Até sexta-feira (14) está vigente a transferência da Livelo para a Smiles com até 90% de bônus, e para aproveitar o maior bônus e preciso fazer parte do Clube Smiles! Sendo assim, você pode aproveitar ...",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "Bing News RSS",
           "status_validacao": "pendente",
           "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
@@ -1231,9 +1147,9 @@
           "titulo": "Dá para acumular milhas sem ter cartão de crédito?",
           "publicador": "",
           "publicado_em": "Sun, 04 Oct 2026 12:00:00 GMT",
-          "link_resultado": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b114d78e5d84a6ea52a79bdb1608400&url=https%3a%2f%2fpassageirodeprimeira.com%2facumular-milhas-sem-cartao-de-credito%2f&c=14187654299835542222&mkt=en-us",
+          "link_resultado": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b127d38ad894eaf8788e2fc599631ec&url=https%3a%2f%2fpassageirodeprimeira.com%2facumular-milhas-sem-cartao-de-credito%2f&c=14187654299835542222&mkt=en-us",
           "descricao": "Acumular milhas não depende apenas do uso de cartão de crédito, mas de compras bonificadas Participar de programas de fidelidade de companhias aéreas gera pontos ao voar, conforme diversos fatores ...",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "Bing News RSS",
           "status_validacao": "pendente",
           "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
@@ -1243,9 +1159,9 @@
           "titulo": "Assine o Clube Smiles para participar da campanha de transferência bonificada e ainda ganhar 15 mil milhas na hora",
           "publicador": "",
           "publicado_em": "Wed, 26 Mar 2025 14:10:00 GMT",
-          "link_resultado": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b114d78e5d84a6ea52a79bdb1608400&url=https%3a%2f%2fpassageirodeprimeira.com%2fassine-o-clube-smiles-para-participar-da-campanha-de-transferencia-bonificada-e-ainda-ganhar-15-mil-milhas-na-hora%2f&c=6301572149670379150&mkt=en-us",
+          "link_resultado": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b127d38ad894eaf8788e2fc599631ec&url=https%3a%2f%2fpassageirodeprimeira.com%2fassine-o-clube-smiles-para-participar-da-campanha-de-transferencia-bonificada-e-ainda-ganhar-15-mil-milhas-na-hora%2f&c=6301572149670379150&mkt=en-us",
           "descricao": "Em uma parceria exclusiva com o PP, a Smiles está oferecendo 1.000 milhas do plano + 9.000 milhas bônus, totalizando 10.000 milhas na hora para quem contratar o Plano 1.000 mensal do Clube Smiles e ...",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "Bing News RSS",
           "status_validacao": "pendente",
           "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
@@ -1255,9 +1171,9 @@
           "titulo": "Partiu Europa? LATAM oferece trecho para Roma a partir de 65 mil milhas + taxas",
           "publicador": "",
           "publicado_em": "Tue, 14 Jul 2026 06:48:00 GMT",
-          "link_resultado": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b114d78e5d84a6ea52a79bdb1608400&url=https%3a%2f%2fpassageirodeprimeira.com%2fpartiu-europa-latam-oferece-trecho-para-roma-a-partir-de-65-mil-milhas-taxas%2f&c=12738709723301007855&mkt=en-us",
+          "link_resultado": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b127d38ad894eaf8788e2fc599631ec&url=https%3a%2f%2fpassageirodeprimeira.com%2fpartiu-europa-latam-oferece-trecho-para-roma-a-partir-de-65-mil-milhas-taxas%2f&c=12738709723301007855&mkt=en-us",
           "descricao": "LATAM oferece passagens de ida e volta de São Paulo a Roma a partir de 31.398 milhas LATAM Pass Promoção de transferência bonificada garante 20% de pontos extras até 16 de outubro Primeira ...",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "Bing News RSS",
           "status_validacao": "pendente",
           "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
@@ -1267,9 +1183,9 @@
           "titulo": "Voe para Cancún a partir de 31 mil milhas LATAM Pass + taxas",
           "publicador": "",
           "publicado_em": "Mon, 13 Jul 2026 13:35:00 GMT",
-          "link_resultado": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b114d78e5d84a6ea52a79bdb1608400&url=https%3a%2f%2fpassageirodeprimeira.com%2fvoe-para-cancun-a-partir-de-32-mil-milhas-latam-pass-taxas%2f&c=11219444618238156629&mkt=en-us",
+          "link_resultado": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b127d38ad894eaf8788e2fc599631ec&url=https%3a%2f%2fpassageirodeprimeira.com%2fvoe-para-cancun-a-partir-de-32-mil-milhas-latam-pass-taxas%2f&c=11219444618238156629&mkt=en-us",
           "descricao": "Disponibilidade de bilhetes de ida e volta para Cancún a partir de 31.398 milhas LATAM Pass + taxas Voos operados pela LATAM com itinerário de São Paulo para Lima e Cancún Transferência bonificada de ...",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "Bing News RSS",
           "status_validacao": "pendente",
           "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
@@ -1279,9 +1195,9 @@
           "titulo": "Principais erros que você não pode cometer ao juntar milhas em 2026",
           "publicador": "",
           "publicado_em": "Fri, 23 Jan 2026 04:31:00 GMT",
-          "link_resultado": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b114d78e5d84a6ea52a79bdb1608400&url=https%3a%2f%2fpassageirodeprimeira.com%2fprincipais-erros-que-voce-nao-pode-cometer-ao-juntar-milhas-em-2026%2f&c=3706602346659951482&mkt=en-us",
+          "link_resultado": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b127d38ad894eaf8788e2fc599631ec&url=https%3a%2f%2fpassageirodeprimeira.com%2fprincipais-erros-que-voce-nao-pode-cometer-ao-juntar-milhas-em-2026%2f&c=3706602346659951482&mkt=en-us",
           "descricao": "O acúmulo de milhas exige planejamento, conhecimento e estratégia. Com um novo ano se iniciando, é hora de começar a traçar as suas metas de viagens e acumular mais milhas. Nesse processo, muitas ...",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "Bing News RSS",
           "status_validacao": "pendente",
           "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
@@ -1291,9 +1207,9 @@
           "titulo": "Transferir para companhia aérea ou usar Pontos + Dinheiro? Veja qual opção vale mais a pena",
           "publicador": "",
           "publicado_em": "Fri, 09 Oct 2026 08:50:00 GMT",
-          "link_resultado": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b114d78e5d84a6ea52a79bdb1608400&url=https%3a%2f%2fpassageirodeprimeira.com%2ftransferir-companhia-aerea-ou-usar-pontos-dinheiro-veja-qual-opcao-vale-mais-a-pena%2f&c=5940375366161407695&mkt=en-us",
+          "link_resultado": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b127d38ad894eaf8788e2fc599631ec&url=https%3a%2f%2fpassageirodeprimeira.com%2ftransferir-companhia-aerea-ou-usar-pontos-dinheiro-veja-qual-opcao-vale-mais-a-pena%2f&c=5940375366161407695&mkt=en-us",
           "descricao": "Transferência de pontos para companhias aéreas permite emitir passagens com programas parceiros da Esfera Cada programa aéreo possui regras específicas para transferência, incluindo quantidade mínima ...",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "Bing News RSS",
           "status_validacao": "pendente",
           "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
@@ -1303,9 +1219,9 @@
           "titulo": "Voe para Montego Bay a partir de 38 mil milhas LATAM Pass + taxas",
           "publicador": "",
           "publicado_em": "Fri, 31 Jul 2026 13:19:00 GMT",
-          "link_resultado": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b114d78e5d84a6ea52a79bdb1608400&url=https%3a%2f%2fpassageirodeprimeira.com%2fvoe-para-montego-bay-a-partir-de-38-mil-milhas-latam-pass-taxas-2%2f&c=13293982295742688379&mkt=en-us",
+          "link_resultado": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b127d38ad894eaf8788e2fc599631ec&url=https%3a%2f%2fpassageirodeprimeira.com%2fvoe-para-montego-bay-a-partir-de-38-mil-milhas-latam-pass-taxas-2%2f&c=13293982295742688379&mkt=en-us",
           "descricao": "Disponibilidade de bilhetes entre Rio de Janeiro e Montego Bay a partir de 38.407 milhas LATAM Pass Promoção de transferência bonificada oferece 20% de pontos extras até 31 de outubro Primeira ...",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "Bing News RSS",
           "status_validacao": "pendente",
           "observacao": "Pista de busca; confirmar campanha, validade e regras em fonte oficial antes de divulgar."
@@ -1341,7 +1257,7 @@
           "publicado_em": "",
           "link_resultado": "https://www.melhoresdestinos.com.br/bonus-azul-abril24.html",
           "descricao": "",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "busca_direta_site",
           "status_validacao": "pendente_confirmacao_oficial",
           "observacao": "Artigo encontrado diretamente; confirmar prazo e regulamento oficial."
@@ -1353,7 +1269,7 @@
           "publicado_em": "",
           "link_resultado": "https://www.melhoresdestinos.com.br/bonus-azul-mar24.html",
           "descricao": "",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "busca_direta_site",
           "status_validacao": "pendente_confirmacao_oficial",
           "observacao": "Artigo encontrado diretamente; confirmar prazo e regulamento oficial."
@@ -1365,7 +1281,7 @@
           "publicado_em": "",
           "link_resultado": "https://www.melhoresdestinos.com.br/azul-bonus-mar24.html",
           "descricao": "",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "busca_direta_site",
           "status_validacao": "pendente_confirmacao_oficial",
           "observacao": "Artigo encontrado diretamente; confirmar prazo e regulamento oficial."
@@ -1377,7 +1293,7 @@
           "publicado_em": "",
           "link_resultado": "https://www.melhoresdestinos.com.br/tudoazul-bonus-110-abril21.html",
           "descricao": "",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "busca_direta_site",
           "status_validacao": "pendente_confirmacao_oficial",
           "observacao": "Artigo encontrado diretamente; confirmar prazo e regulamento oficial."
@@ -1389,7 +1305,7 @@
           "publicado_em": "",
           "link_resultado": "https://www.melhoresdestinos.com.br/tudoazul-110-bonus.html",
           "descricao": "",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "busca_direta_site",
           "status_validacao": "pendente_confirmacao_oficial",
           "observacao": "Artigo encontrado diretamente; confirmar prazo e regulamento oficial."
@@ -1401,7 +1317,7 @@
           "publicado_em": "",
           "link_resultado": "https://www.melhoresdestinos.com.br/tudoazul-promocao-bancos.html",
           "descricao": "",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "busca_direta_site",
           "status_validacao": "pendente_confirmacao_oficial",
           "observacao": "Artigo encontrado diretamente; confirmar prazo e regulamento oficial."
@@ -1413,7 +1329,7 @@
           "publicado_em": "",
           "link_resultado": "https://www.melhoresdestinos.com.br/tudoazul-bonus-90.html",
           "descricao": "",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "busca_direta_site",
           "status_validacao": "pendente_confirmacao_oficial",
           "observacao": "Artigo encontrado diretamente; confirmar prazo e regulamento oficial."
@@ -1425,7 +1341,7 @@
           "publicado_em": "",
           "link_resultado": "https://www.melhoresdestinos.com.br/tudoazul-bonus-jan-2020.html",
           "descricao": "",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "busca_direta_site",
           "status_validacao": "pendente_confirmacao_oficial",
           "observacao": "Artigo encontrado diretamente; confirmar prazo e regulamento oficial."
@@ -1536,7 +1452,7 @@
           "publicado_em": "",
           "link_resultado": "https://mestredasmilhas.com/bonus-na-transferencia-ate-que-ponto-vale-a-pena-transferir/",
           "descricao": "",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "busca_direta_site",
           "status_validacao": "pendente_confirmacao_oficial",
           "observacao": "Artigo encontrado diretamente; confirmar prazo e regulamento oficial."
@@ -1548,7 +1464,7 @@
           "publicado_em": "",
           "link_resultado": "https://mestredasmilhas.com/transferencia-bonificada-como-aproveitar-sem-comprometer-orcamento/",
           "descricao": "",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "busca_direta_site",
           "status_validacao": "pendente_confirmacao_oficial",
           "observacao": "Artigo encontrado diretamente; confirmar prazo e regulamento oficial."
@@ -1560,7 +1476,7 @@
           "publicado_em": "",
           "link_resultado": "https://mestredasmilhas.com/livelo-oferece-ate-70-de-bonus-na-transferencia-de-pontos-para-o-programa-de-fidelidade-da-azul/",
           "descricao": "",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "busca_direta_site",
           "status_validacao": "pendente_confirmacao_oficial",
           "observacao": "Artigo encontrado diretamente; confirmar prazo e regulamento oficial."
@@ -1671,7 +1587,7 @@
           "publicado_em": "",
           "link_resultado": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-100-de-bonus-nas-transferencias-de-pontos-do-banco-bv/",
           "descricao": "",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "busca_direta_site",
           "status_validacao": "pendente_confirmacao_oficial",
           "observacao": "Artigo encontrado diretamente; confirmar prazo e regulamento oficial."
@@ -1683,7 +1599,7 @@
           "publicado_em": "",
           "link_resultado": "https://passageirodeprimeira.com/azul-fidelidade-bonus-transferencias-banco-bv-banrisul/",
           "descricao": "",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "busca_direta_site",
           "status_validacao": "pendente_confirmacao_oficial",
           "observacao": "Artigo encontrado diretamente; confirmar prazo e regulamento oficial."
@@ -1695,7 +1611,7 @@
           "publicado_em": "",
           "link_resultado": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-60-de-bonus-nas-transferencias-de-pontos-do-banco-bv-e-do-zaffari-card/",
           "descricao": "",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "busca_direta_site",
           "status_validacao": "pendente_confirmacao_oficial",
           "observacao": "Artigo encontrado diretamente; confirmar prazo e regulamento oficial."
@@ -1707,7 +1623,7 @@
           "publicado_em": "",
           "link_resultado": "https://passageirodeprimeira.com/azul-fidelidade-70-bonus-transferencias-pontos-banco-bv/",
           "descricao": "",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "busca_direta_site",
           "status_validacao": "pendente_confirmacao_oficial",
           "observacao": "Artigo encontrado diretamente; confirmar prazo e regulamento oficial."
@@ -1719,7 +1635,7 @@
           "publicado_em": "",
           "link_resultado": "https://passageirodeprimeira.com/tudoazul-oferece-ate-60-de-bonus-nas-transferencias-de-pontos-do-banco-bv/",
           "descricao": "",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "busca_direta_site",
           "status_validacao": "pendente_confirmacao_oficial",
           "observacao": "Artigo encontrado diretamente; confirmar prazo e regulamento oficial."
@@ -1731,7 +1647,7 @@
           "publicado_em": "",
           "link_resultado": "https://passageirodeprimeira.com/tudoazul-oferece-100-de-bonus-nas-transferencias-de-pontos-do-banco-bv/",
           "descricao": "",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "busca_direta_site",
           "status_validacao": "pendente_confirmacao_oficial",
           "observacao": "Artigo encontrado diretamente; confirmar prazo e regulamento oficial."
@@ -1743,7 +1659,7 @@
           "publicado_em": "",
           "link_resultado": "https://passageirodeprimeira.com/assine-o-clube-smiles-para-participar-da-campanha-de-transferencia-bonificada-e-ainda-ganhar-15-mil-milhas-na-hora/",
           "descricao": "",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "busca_direta_site",
           "status_validacao": "pendente_confirmacao_oficial",
           "observacao": "Artigo encontrado diretamente; confirmar prazo e regulamento oficial."
@@ -1755,7 +1671,7 @@
           "publicado_em": "",
           "link_resultado": "https://passageirodeprimeira.com/quer-participar-da-transferencia-bonificada-assine-agora-o-clube-smiles-e-ainda-ganhe-15-mil-milhas/",
           "descricao": "",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "busca_direta_site",
           "status_validacao": "pendente_confirmacao_oficial",
           "observacao": "Artigo encontrado diretamente; confirmar prazo e regulamento oficial."
@@ -1891,7 +1807,7 @@
           "publicado_em": "",
           "link_resultado": "https://www.melhoresdestinos.com.br/bonus-azul-abril24.html",
           "descricao": "",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "busca_direta_site",
           "status_validacao": "pendente_confirmacao_oficial",
           "observacao": "Artigo encontrado diretamente; confirmar prazo e regulamento oficial."
@@ -1903,7 +1819,7 @@
           "publicado_em": "",
           "link_resultado": "https://www.melhoresdestinos.com.br/bonus-azul-mar24.html",
           "descricao": "",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "busca_direta_site",
           "status_validacao": "pendente_confirmacao_oficial",
           "observacao": "Artigo encontrado diretamente; confirmar prazo e regulamento oficial."
@@ -1915,7 +1831,7 @@
           "publicado_em": "",
           "link_resultado": "https://www.melhoresdestinos.com.br/azul-bonus-mar24.html",
           "descricao": "",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "busca_direta_site",
           "status_validacao": "pendente_confirmacao_oficial",
           "observacao": "Artigo encontrado diretamente; confirmar prazo e regulamento oficial."
@@ -1927,7 +1843,7 @@
           "publicado_em": "",
           "link_resultado": "https://www.melhoresdestinos.com.br/tudoazul-bonus-110-abril21.html",
           "descricao": "",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "busca_direta_site",
           "status_validacao": "pendente_confirmacao_oficial",
           "observacao": "Artigo encontrado diretamente; confirmar prazo e regulamento oficial."
@@ -1939,7 +1855,7 @@
           "publicado_em": "",
           "link_resultado": "https://www.melhoresdestinos.com.br/tudoazul-110-bonus.html",
           "descricao": "",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "busca_direta_site",
           "status_validacao": "pendente_confirmacao_oficial",
           "observacao": "Artigo encontrado diretamente; confirmar prazo e regulamento oficial."
@@ -1951,7 +1867,7 @@
           "publicado_em": "",
           "link_resultado": "https://www.melhoresdestinos.com.br/tudoazul-promocao-bancos.html",
           "descricao": "",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "busca_direta_site",
           "status_validacao": "pendente_confirmacao_oficial",
           "observacao": "Artigo encontrado diretamente; confirmar prazo e regulamento oficial."
@@ -1963,7 +1879,7 @@
           "publicado_em": "",
           "link_resultado": "https://www.melhoresdestinos.com.br/tudoazul-bonus-90.html",
           "descricao": "",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "busca_direta_site",
           "status_validacao": "pendente_confirmacao_oficial",
           "observacao": "Artigo encontrado diretamente; confirmar prazo e regulamento oficial."
@@ -1975,7 +1891,7 @@
           "publicado_em": "",
           "link_resultado": "https://www.melhoresdestinos.com.br/tudoazul-bonus-jan-2020.html",
           "descricao": "",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "busca_direta_site",
           "status_validacao": "pendente_confirmacao_oficial",
           "observacao": "Artigo encontrado diretamente; confirmar prazo e regulamento oficial."
@@ -2086,7 +2002,7 @@
           "publicado_em": "",
           "link_resultado": "https://mestredasmilhas.com/bonus-na-transferencia-ate-que-ponto-vale-a-pena-transferir/",
           "descricao": "",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "busca_direta_site",
           "status_validacao": "pendente_confirmacao_oficial",
           "observacao": "Artigo encontrado diretamente; confirmar prazo e regulamento oficial."
@@ -2098,7 +2014,7 @@
           "publicado_em": "",
           "link_resultado": "https://mestredasmilhas.com/transferencia-bonificada-como-aproveitar-sem-comprometer-orcamento/",
           "descricao": "",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "busca_direta_site",
           "status_validacao": "pendente_confirmacao_oficial",
           "observacao": "Artigo encontrado diretamente; confirmar prazo e regulamento oficial."
@@ -2110,7 +2026,7 @@
           "publicado_em": "",
           "link_resultado": "https://mestredasmilhas.com/livelo-oferece-ate-70-de-bonus-na-transferencia-de-pontos-para-o-programa-de-fidelidade-da-azul/",
           "descricao": "",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "busca_direta_site",
           "status_validacao": "pendente_confirmacao_oficial",
           "observacao": "Artigo encontrado diretamente; confirmar prazo e regulamento oficial."
@@ -2221,7 +2137,7 @@
           "publicado_em": "",
           "link_resultado": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-100-de-bonus-nas-transferencias-de-pontos-do-banco-bv/",
           "descricao": "",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "busca_direta_site",
           "status_validacao": "pendente_confirmacao_oficial",
           "observacao": "Artigo encontrado diretamente; confirmar prazo e regulamento oficial."
@@ -2233,7 +2149,7 @@
           "publicado_em": "",
           "link_resultado": "https://passageirodeprimeira.com/azul-fidelidade-bonus-transferencias-banco-bv-banrisul/",
           "descricao": "",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "busca_direta_site",
           "status_validacao": "pendente_confirmacao_oficial",
           "observacao": "Artigo encontrado diretamente; confirmar prazo e regulamento oficial."
@@ -2245,7 +2161,7 @@
           "publicado_em": "",
           "link_resultado": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-60-de-bonus-nas-transferencias-de-pontos-do-banco-bv-e-do-zaffari-card/",
           "descricao": "",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "busca_direta_site",
           "status_validacao": "pendente_confirmacao_oficial",
           "observacao": "Artigo encontrado diretamente; confirmar prazo e regulamento oficial."
@@ -2257,7 +2173,7 @@
           "publicado_em": "",
           "link_resultado": "https://passageirodeprimeira.com/azul-fidelidade-70-bonus-transferencias-pontos-banco-bv/",
           "descricao": "",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "busca_direta_site",
           "status_validacao": "pendente_confirmacao_oficial",
           "observacao": "Artigo encontrado diretamente; confirmar prazo e regulamento oficial."
@@ -2269,7 +2185,7 @@
           "publicado_em": "",
           "link_resultado": "https://passageirodeprimeira.com/tudoazul-oferece-ate-60-de-bonus-nas-transferencias-de-pontos-do-banco-bv/",
           "descricao": "",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "busca_direta_site",
           "status_validacao": "pendente_confirmacao_oficial",
           "observacao": "Artigo encontrado diretamente; confirmar prazo e regulamento oficial."
@@ -2281,7 +2197,7 @@
           "publicado_em": "",
           "link_resultado": "https://passageirodeprimeira.com/tudoazul-oferece-100-de-bonus-nas-transferencias-de-pontos-do-banco-bv/",
           "descricao": "",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "busca_direta_site",
           "status_validacao": "pendente_confirmacao_oficial",
           "observacao": "Artigo encontrado diretamente; confirmar prazo e regulamento oficial."
@@ -2293,7 +2209,7 @@
           "publicado_em": "",
           "link_resultado": "https://passageirodeprimeira.com/assine-o-clube-smiles-para-participar-da-campanha-de-transferencia-bonificada-e-ainda-ganhar-15-mil-milhas-na-hora/",
           "descricao": "",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "busca_direta_site",
           "status_validacao": "pendente_confirmacao_oficial",
           "observacao": "Artigo encontrado diretamente; confirmar prazo e regulamento oficial."
@@ -2305,7 +2221,7 @@
           "publicado_em": "",
           "link_resultado": "https://passageirodeprimeira.com/quer-participar-da-transferencia-bonificada-assine-agora-o-clube-smiles-e-ainda-ganhe-15-mil-milhas/",
           "descricao": "",
-          "consultado_em": "2026-12-03T08:07:09-03:00",
+          "consultado_em": "2026-12-04T05:43:07-03:00",
           "fonte_busca": "busca_direta_site",
           "status_validacao": "pendente_confirmacao_oficial",
           "observacao": "Artigo encontrado diretamente; confirmar prazo e regulamento oficial."
